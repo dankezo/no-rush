@@ -1,0 +1,11 @@
+{
+  "gate_checks": {
+    "error_recall": false,
+    "flagged_share": false,
+    "critical_top10_nonregression": true,
+    "critical_top10_presence": true,
+    "all_false_urgent_traps_low_or_normal": true
+  },
+  "all_pass": false,
+  "audit_status": "verified including negative results"
+}

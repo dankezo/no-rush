@@ -1,0 +1,5 @@
+Excerpt. Aborted attempt excluded from scores. Local paths removed.
+T31 technical critical False 4.646
+T32 billing high True 4.258
+    tmp.replace(target)
+PermissionError: [WinError 5] Access is denied: 'classifications.tmp' -> 'classifications.json'

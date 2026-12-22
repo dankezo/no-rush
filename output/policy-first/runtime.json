@@ -1,0 +1,74 @@
+{
+  "utc": "2026-12-21T16:15:16.246Z",
+  "harness": "9f77f678277b483671c6e49aefe53f853eefc379",
+  "node": "v24.19.0",
+  "os": "10.0.26300",
+  "cpu": "AMD Ryzen 7 H 255 w/ Radeon 780M Graphics",
+  "logical": 16,
+  "ram_bytes": 33580437504,
+  "runtime": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+  "repo": "XHToken/Spark-X2.6-1.7B-GGUF",
+  "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+  "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+  "size": 1768720512,
+  "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+  "gateway": "LocalModelService / LocalModelGateway on 127.0.0.1",
+  "load_s": 5.5229846,
+  "states": [
+    {
+      "utc": "2026-12-21T16:15:14.074Z",
+      "modelId": "spark-x2.6-1.7b",
+      "status": "loading",
+      "settings": {
+        "device": "none",
+        "gpuLayers": 0,
+        "threads": 4,
+        "contextWindow": 2048,
+        "outputTokenLimit": 220,
+        "idleSeconds": 600,
+        "kvCache": "f16",
+        "generationAcceleration": false
+      },
+      "layout": "default",
+      "draft": false
+    },
+    {
+      "utc": "2026-12-21T16:15:16.244Z",
+      "modelId": "spark-x2.6-1.7b",
+      "status": "ready",
+      "settings": {
+        "device": "none",
+        "gpuLayers": 0,
+        "threads": 4,
+        "contextWindow": 2048,
+        "outputTokenLimit": 220,
+        "idleSeconds": 600,
+        "kvCache": "f16",
+        "generationAcceleration": false
+      },
+      "layout": "default",
+      "draft": false,
+      "device": "CPU"
+    }
+  ],
+  "snapshot": {
+    "modelId": "spark-x2.6-1.7b",
+    "status": "ready",
+    "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": 4,
+      "contextWindow": 2048,
+      "outputTokenLimit": 220,
+      "idleSeconds": 600,
+      "kvCache": "f16",
+      "generationAcceleration": false
+    },
+    "layout": "default",
+    "draft": false,
+    "device": "CPU",
+    "driver": "unknown",
+    "preferredLayout": "default",
+    "kvFallback": null
+  }
+}

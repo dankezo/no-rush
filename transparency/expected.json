@@ -1,0 +1,1 @@
+{"n_total":100,"review_flag_catches_errors":"9/19","sets":{"dev":{"critical_recall":"6/7","n":40,"urgency_correct":"26/40"},"en_heldout":{"n":40,"urgency_correct":"25/40"},"vi_heldout":{"n":20,"urgency_correct":"8/20"}}}

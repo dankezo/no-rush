@@ -1,0 +1,28 @@
+{
+  "headline_sets": {
+    "dev": {
+      "n": 40,
+      "urgency_correct": "26/40",
+      "category_correct": "34/40",
+      "both_correct": "21/40",
+      "critical_recall": "6/7"
+    },
+    "en_heldout": {
+      "n": 40,
+      "urgency_correct": "25/40",
+      "category_correct": "31/40",
+      "both_correct": "19/40",
+      "critical_recall": "4/6"
+    },
+    "vi_heldout": {
+      "n": 20,
+      "urgency_correct": "8/20",
+      "category_correct": "14/20",
+      "both_correct": "4/20",
+      "critical_recall": "1/3"
+    }
+  },
+  "review_error_recall_development_only": "9/19",
+  "review_error_recall_all_100": "27/56"
+}
+VERIFY OK (scope-aware): original expected.json preserved; 9/19 is development only.

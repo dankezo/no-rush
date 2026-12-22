@@ -1,0 +1,72 @@
+[
+  {
+    "skill": "edge-tables",
+    "operation": "calculate",
+    "parameters": {
+      "data": [
+        "support-triage.xlsx"
+      ],
+      "query": "SELECT count(*) AS rows_total, count(DISTINCT Ticket) AS distinct_ids,\n count(*) FILTER (WHERE coalesce(trim(Ticket),'')='' OR coalesce(trim(Subject),'')='' OR coalesce(trim(\"Proposed action\"),'')='' OR coalesce(trim(\"Original message\"),'')='' OR coalesce(trim(\"Spark reason\"),'')='' OR coalesce(trim(Checkpoint),'')='' OR coalesce(Flag,'') NOT IN ('Yes','No') OR coalesce(Category,'') NOT IN ('account','billing','technical','feature_request','other') OR coalesce(Urgency,'') NOT IN ('low','normal','high','critical')) AS invalid_rows,\n count(*) FILTER (WHERE Flag='Yes') AS flagged, count(*) FILTER (WHERE Urgency='critical') AS critical, count(*) FILTER (WHERE Urgency='high') AS high, count(*) FILTER (WHERE Urgency='normal') AS normal, count(*) FILTER (WHERE Urgency='low') AS low FROM Triage",
+      "output": "delivery-check.json",
+      "basis": "Reopen the delivered XLSX. Require 40 unique tickets and complete labels, actions and evidence."
+    },
+    "utc": "2026-12-22T01:16:28.653Z",
+    "access": [
+      {
+        "tool": "read",
+        "local": "support-triage.xlsx"
+      },
+      {
+        "tool": "write",
+        "local": "delivery-check.json"
+      }
+    ],
+    "result": {
+      "artifacts": [
+        ".\\delivery-check.json"
+      ],
+      "row_count": 1,
+      "columns": [
+        "rows_total",
+        "distinct_ids",
+        "invalid_rows",
+        "flagged",
+        "critical",
+        "high",
+        "normal",
+        "low"
+      ],
+      "basis": "Reopen the delivered XLSX. Require 40 unique tickets and complete labels, actions and evidence.",
+      "notes": [
+        "Reuse these rows in Excel by putting SELECT * FROM delivery-check in an excel SQL block."
+      ],
+      "preview": {
+        "columns": [
+          "rows_total",
+          "distinct_ids",
+          "invalid_rows",
+          "flagged",
+          "critical",
+          "high",
+          "normal",
+          "low"
+        ],
+        "rows": [
+          [
+            40,
+            40,
+            0,
+            21,
+            9,
+            13,
+            5,
+            13
+          ]
+        ],
+        "total": 1,
+        "next_offset": null
+      }
+    },
+    "done": "2026-12-22T01:16:31.261Z"
+  }
+]

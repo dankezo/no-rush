@@ -1,0 +1,362 @@
+{
+  "n": 40,
+  "category": 34,
+  "category_accuracy": 0.85,
+  "urgency": 26,
+  "urgency_accuracy": 0.65,
+  "both": 21,
+  "both_accuracy": 0.525,
+  "critical_recall": "6/7",
+  "false_urgent_low": "3/3",
+  "needs_review": {
+    "count": 21,
+    "caught": 9,
+    "precision": 0.42857142857142855,
+    "recall": 0.47368421052631576,
+    "ids": [
+      "T01",
+      "T02",
+      "T05",
+      "T07",
+      "T09",
+      "T11",
+      "T13",
+      "T15",
+      "T17",
+      "T18",
+      "T21",
+      "T25",
+      "T27",
+      "T28",
+      "T29",
+      "T32",
+      "T34",
+      "T35",
+      "T36",
+      "T37",
+      "T39"
+    ]
+  },
+  "retries": 0,
+  "fallback": [],
+  "load_s": 5.8753478999999995,
+  "total_s": 177.62464589998126,
+  "loop_s": 177.7639362999471,
+  "mean_s": 4.440616147499531,
+  "median_s": 4.425712550058961,
+  "p95_s": 4.863529800088145,
+  "distribution": {
+    "critical": 9,
+    "high": 13,
+    "low": 13,
+    "normal": 5
+  },
+  "misses": [
+    {
+      "id": "T03",
+      "gold": [
+        "account",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "how-to",
+      "reason": "Desired new capability (CSV export) with vague request and no urgency indicators"
+    },
+    {
+      "id": "T05",
+      "gold": [
+        "technical",
+        "high"
+      ],
+      "pred": [
+        "technical",
+        "critical"
+      ],
+      "review": true,
+      "reference": "crash",
+      "reason": "Version 4.2 crashes immediately after login on Android 14 with reinstall not helping, indicating production system availability and functional failure"
+    },
+    {
+      "id": "T07",
+      "gold": [
+        "account",
+        "high"
+      ],
+      "pred": [
+        "account",
+        "critical"
+      ],
+      "review": true,
+      "reference": "lockout",
+      "reason": "Ticket describes production-level access failure (admin locked out, billing settings inaccessible) with no workaround, indicating critical impact and missing details for urgency assessment."
+    },
+    {
+      "id": "T10",
+      "gold": [
+        "billing",
+        "low"
+      ],
+      "pred": [
+        "billing",
+        "normal"
+      ],
+      "review": false,
+      "reference": "pricing question",
+      "reason": "Ticket asks about pricing tiers, which falls under billing topic, and the question is a general inquiry without missing details or security/money decisions."
+    },
+    {
+      "id": "T14",
+      "gold": [
+        "feature_request",
+        "normal"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "feature",
+      "reason": "Desired new capability (PDF export) with no urgent impact or missing details."
+    },
+    {
+      "id": "T15",
+      "gold": [
+        "technical",
+        "normal"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": true,
+      "reference": "missing context",
+      "reason": "The ticket states 'it does not work' with no additional details, indicating unclear impact and missing context."
+    },
+    {
+      "id": "T16",
+      "gold": [
+        "other",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "false urgent",
+      "reason": "Desired new capability (meeting room booking) with no urgency or missing details"
+    },
+    {
+      "id": "T17",
+      "gold": [
+        "account",
+        "high"
+      ],
+      "pred": [
+        "technical",
+        "critical"
+      ],
+      "review": true,
+      "reference": "login blocked",
+      "reason": "SMS codes never arrive and email login is blocked, indicating production access failure with no workaround or clear resolution path"
+    },
+    {
+      "id": "T19",
+      "gold": [
+        "technical",
+        "normal"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": false,
+      "reference": "performance",
+      "reason": "Technical defect causing slow dashboard loading (40 seconds) with painful impact, but no security, privacy, money, or unclear details."
+    },
+    {
+      "id": "T20",
+      "gold": [
+        "feature_request",
+        "normal"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "feature",
+      "reason": "Desired new capability (Slack notifications for new orders) with no urgency or missing details indicating unclear impact."
+    },
+    {
+      "id": "T21",
+      "gold": [
+        "technical",
+        "critical"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": true,
+      "reference": "visible breakage",
+      "reason": "Broken product images since a recent deploy with a store that looks empty indicates a technical defect and missing details for impact assessment"
+    },
+    {
+      "id": "T25",
+      "gold": [
+        "technical",
+        "normal"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": true,
+      "reference": "single order",
+      "reason": "Order processing stuck for 3 days with only customer complaint and no other orders affected, indicating unclear impact and missing details."
+    },
+    {
+      "id": "T26",
+      "gold": [
+        "technical",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "false critical",
+      "reason": "Desired new capability (font change) with no blockage, delay, or security/money issues, but lacks details for impact assessment."
+    },
+    {
+      "id": "T30",
+      "gold": [
+        "account",
+        "low"
+      ],
+      "pred": [
+        "account",
+        "normal"
+      ],
+      "review": false,
+      "reference": "plan question",
+      "reason": "Ticket asks about account plan entitlements, which falls under account topic; no missing details or security/money issues indicated."
+    },
+    {
+      "id": "T32",
+      "gold": [
+        "billing",
+        "normal"
+      ],
+      "pred": [
+        "billing",
+        "high"
+      ],
+      "review": true,
+      "reference": "pricing",
+      "reason": "Complaint about price increase and loyalty discount, which involves money decisions and potential incorrect money impact."
+    },
+    {
+      "id": "T33",
+      "gold": [
+        "feature_request",
+        "normal"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "feature",
+      "reason": "Desired new capability (barcode scanning) with no urgency or missing details indicating unclear impact."
+    },
+    {
+      "id": "T35",
+      "gold": [
+        "other",
+        "normal"
+      ],
+      "pred": [
+        "other",
+        "low"
+      ],
+      "review": true,
+      "reference": "empty ticket",
+      "reason": "Missing body and empty ticket requires review due to unclear impact and missing details"
+    },
+    {
+      "id": "T37",
+      "gold": [
+        "technical",
+        "high"
+      ],
+      "pred": [
+        "billing",
+        "high"
+      ],
+      "review": true,
+      "reference": "data correctness",
+      "reason": "Revenue report counts refunded orders twice with numbers not matching the bank, indicating incorrect money and a mismatch with financial records."
+    },
+    {
+      "id": "T38",
+      "gold": [
+        "other",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "training",
+      "reason": "Desired new capability (training session booking) with no urgency or missing details requiring review."
+    }
+  ],
+  "additional_review": {
+    "count": 32,
+    "caught": 14,
+    "precision": 0.4375,
+    "recall": 0.7368421052631579,
+    "ids": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T13",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T29",
+      "T31",
+      "T32",
+      "T34",
+      "T35",
+      "T36",
+      "T37",
+      "T39",
+      "T40"
+    ]
+  }
+}

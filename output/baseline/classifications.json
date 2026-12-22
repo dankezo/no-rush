@@ -1,0 +1,1530 @@
+{
+  "profile": "base",
+  "python": "3.12.10",
+  "temperature": 0,
+  "max_tokens": 220,
+  "enable_thinking": false,
+  "rows": [
+    {
+      "ticket_id": "T01",
+      "subject": "Production API returning 500 for all customers",
+      "body": "Since 09:12 every API call returns 500. Our checkout is down and customers cannot pay.",
+      "category": "technical",
+      "urgency": "critical",
+      "suggested_action": "Investigate and resolve API 500 errors",
+      "needs_review": false,
+      "reason": "Service is down and revenue is blocked, indicating critical urgency.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Production API returning 500 for all customers\nTicket body: Since 09:12 every API call returns 500. Our checkout is down and customers cannot pay.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"critical\", \"suggested_action\": \"Investigate and resolve API 500 errors\", \"needs_review\": false, \"reason\": \"Service is down and revenue is blocked, indicating critical urgency.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 236,
+            "total_tokens": 296,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 236,
+            "prompt_ms": 1527.034,
+            "prompt_per_token_ms": 6.4704830508474585,
+            "prompt_per_second": 154.54796684291244,
+            "predicted_n": 60,
+            "predicted_ms": 1816.21,
+            "predicted_per_token_ms": 30.783220338983053,
+            "predicted_per_second": 32.48523023218681
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.379781600087881
+    },
+    {
+      "ticket_id": "T02",
+      "subject": "Charged twice for December invoice",
+      "body": "Invoice INV-221 was charged twice on the same card. Please refund the duplicate.",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "Process refund for duplicate charge",
+      "needs_review": false,
+      "reason": "Invoice was charged twice for December, requiring refund of duplicate charge",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Charged twice for December invoice\nTicket body: Invoice INV-221 was charged twice on the same card. Please refund the duplicate.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"Process refund for duplicate charge\", \"needs_review\": false, \"reason\": \"Invoice was charged twice for December, requiring refund of duplicate charge\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 228,
+            "total_tokens": 281,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 219,
+            "prompt_ms": 1421.255,
+            "prompt_per_token_ms": 6.489748858447489,
+            "prompt_per_second": 154.08916767223332,
+            "predicted_n": 53,
+            "predicted_ms": 1719.743,
+            "predicted_per_token_ms": 33.07198076923077,
+            "predicted_per_second": 30.23707612125765
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.15332269994542
+    },
+    {
+      "ticket_id": "T03",
+      "subject": "How do I export my data?",
+      "body": "I want a CSV export of last month orders. Where is the export button?",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Provide a CSV export option for last month orders",
+      "needs_review": false,
+      "reason": "User requests a feature for data export, not a blocking issue or urgent need",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: How do I export my data?\nTicket body: I want a CSV export of last month orders. Where is the export button?\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Provide a CSV export option for last month orders\", \"needs_review\": false, \"reason\": \"User requests a feature for data export, not a blocking issue or urgent need\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 224,
+            "total_tokens": 284,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 215,
+            "prompt_ms": 1265.852,
+            "prompt_per_token_ms": 5.887683720930233,
+            "prompt_per_second": 169.8460799524747,
+            "predicted_n": 60,
+            "predicted_ms": 1857.004,
+            "predicted_per_token_ms": 31.474644067796607,
+            "predicted_per_second": 31.771606307794706
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.1469603000441566
+    },
+    {
+      "ticket_id": "T04",
+      "subject": "URGENT!!! Password reset link",
+      "body": "I need a password reset link when you get a chance, no rush, I am on holiday until Monday.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Provide password reset link",
+      "needs_review": false,
+      "reason": "User requests a password reset link with no rush and is on holiday until Monday.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: URGENT!!! Password reset link\nTicket body: I need a password reset link when you get a chance, no rush, I am on holiday until Monday.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Provide password reset link\", \"needs_review\": false, \"reason\": \"User requests a password reset link with no rush and is on holiday until Monday.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 56,
+            "prompt_tokens": 230,
+            "total_tokens": 286,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 221,
+            "prompt_ms": 1479.485,
+            "prompt_per_token_ms": 6.6945022624434385,
+            "prompt_per_second": 149.3763032406547,
+            "predicted_n": 56,
+            "predicted_ms": 1732.509,
+            "predicted_per_token_ms": 31.500163636363638,
+            "predicted_per_second": 31.745866832437812
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.2451013000681996
+    },
+    {
+      "ticket_id": "T05",
+      "subject": "App crashes on login after update",
+      "body": "Version 4.2 crashes immediately after login on Android 14. Reinstall did not help.",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "Investigate and resolve crash on login after update",
+      "needs_review": false,
+      "reason": "Version 4.2 crashes immediately after login on Android 14 with reinstall not helping, indicating a technical issue.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: App crashes on login after update\nTicket body: Version 4.2 crashes immediately after login on Android 14. Reinstall did not help.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"high\", \"suggested_action\": \"Investigate and resolve crash on login after update\", \"needs_review\": false, \"reason\": \"Version 4.2 crashes immediately after login on Android 14 with reinstall not helping, indicating a technical issue.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 71,
+            "prompt_tokens": 228,
+            "total_tokens": 299,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 219,
+            "prompt_ms": 1417.341,
+            "prompt_per_token_ms": 6.471876712328767,
+            "prompt_per_second": 154.5146863034372,
+            "predicted_n": 71,
+            "predicted_ms": 2200.398,
+            "predicted_per_token_ms": 31.434257142857145,
+            "predicted_per_second": 31.812426660994966
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.629670099937357
+    },
+    {
+      "ticket_id": "T06",
+      "subject": "Feature request: dark mode",
+      "body": "Dark mode would be nice for night shifts. Not blocking anything.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Add dark mode feature",
+      "needs_review": false,
+      "reason": "User requests dark mode for night shifts and it is not blocking anything.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Feature request: dark mode\nTicket body: Dark mode would be nice for night shifts. Not blocking anything.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\":\"feature_request\",\"urgency\":\"low\",\"suggested_action\":\"Add dark mode feature\",\"needs_review\":false,\"reason\":\"User requests dark mode for night shifts and it is not blocking anything.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 46,
+            "prompt_tokens": 219,
+            "total_tokens": 265,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 210,
+            "prompt_ms": 1344.922,
+            "prompt_per_token_ms": 6.404390476190477,
+            "prompt_per_second": 156.142884122648,
+            "predicted_n": 46,
+            "predicted_ms": 1411.809,
+            "predicted_per_token_ms": 31.373533333333334,
+            "predicted_per_second": 31.873999953251467
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.782513500074856
+    },
+    {
+      "ticket_id": "T07",
+      "subject": "Cannot access admin panel, team locked out",
+      "body": "Our only admin left the company and nobody can access billing settings. We are locked out.",
+      "category": "account",
+      "urgency": "critical",
+      "suggested_action": "Investigate and restore admin access",
+      "needs_review": false,
+      "reason": "Service access is blocked due to missing admin account",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Cannot access admin panel, team locked out\nTicket body: Our only admin left the company and nobody can access billing settings. We are locked out.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"account\", \"urgency\": \"critical\", \"suggested_action\": \"Investigate and restore admin access\", \"needs_review\": false, \"reason\": \"Service access is blocked due to missing admin account\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 228,
+            "total_tokens": 280,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 219,
+            "prompt_ms": 1451.255,
+            "prompt_per_token_ms": 6.626735159817352,
+            "prompt_per_second": 150.90387285487387,
+            "predicted_n": 52,
+            "predicted_ms": 1600.454,
+            "predicted_per_token_ms": 31.381450980392156,
+            "predicted_per_second": 31.865958034407736
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.073008600040339
+    },
+    {
+      "ticket_id": "T08",
+      "subject": "Invoice address wrong",
+      "body": "The company address on our invoice is outdated. Please update it for next month.",
+      "category": "account",
+      "urgency": "normal",
+      "suggested_action": "Update the invoice address",
+      "needs_review": false,
+      "reason": "Outdated company address on invoice requires correction",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Invoice address wrong\nTicket body: The company address on our invoice is outdated. Please update it for next month.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"account\", \"urgency\": \"normal\", \"suggested_action\": \"Update the invoice address\", \"needs_review\": false, \"reason\": \"Outdated company address on invoice requires correction\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 47,
+            "prompt_tokens": 221,
+            "total_tokens": 268,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1344.411,
+            "prompt_per_token_ms": 6.3415613207547175,
+            "prompt_per_second": 157.68987311171955,
+            "predicted_n": 47,
+            "predicted_ms": 1464.926,
+            "predicted_per_token_ms": 31.846217391304346,
+            "predicted_per_second": 31.40090352686757
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.822580600040965
+    },
+    {
+      "ticket_id": "T09",
+      "subject": "Data sync delayed 6 hours",
+      "body": "Sync has not run for 6 hours. Reports are stale but the store still sells.",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "Investigate and restart data sync process",
+      "needs_review": false,
+      "reason": "Sync has not run for 6 hours and reports are stale, but store still sells, indicating a real issue with workaround availability.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Data sync delayed 6 hours\nTicket body: Sync has not run for 6 hours. Reports are stale but the store still sells.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"high\", \"suggested_action\": \"Investigate and restart data sync process\", \"needs_review\": false, \"reason\": \"Sync has not run for 6 hours and reports are stale, but store still sells, indicating a real issue with workaround availability.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 71,
+            "prompt_tokens": 225,
+            "total_tokens": 296,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 216,
+            "prompt_ms": 1475.065,
+            "prompt_per_token_ms": 6.82900462962963,
+            "prompt_per_second": 146.43422493246058,
+            "predicted_n": 71,
+            "predicted_ms": 2236.267,
+            "predicted_per_token_ms": 31.946671428571427,
+            "predicted_per_second": 31.302165617969592
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.7457057000137866
+    },
+    {
+      "ticket_id": "T10",
+      "subject": "Question about pricing tiers",
+      "body": "What is the difference between Pro and Team plans?",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Provide pricing tier details",
+      "needs_review": false,
+      "reason": "User is asking a question about pricing tiers, which is a feature wish with no urgency cues",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Question about pricing tiers\nTicket body: What is the difference between Pro and Team plans?\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\":\"feature_request\",\"urgency\":\"low\",\"suggested_action\":\"Provide pricing tier details\",\"needs_review\":false,\"reason\":\"User is asking a question about pricing tiers, which is a feature wish with no urgency cues\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 216,
+            "total_tokens": 267,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 207,
+            "prompt_ms": 1327.855,
+            "prompt_per_token_ms": 6.4147584541062805,
+            "prompt_per_second": 155.89051515413956,
+            "predicted_n": 51,
+            "predicted_ms": 1527.847,
+            "predicted_per_token_ms": 30.55694,
+            "predicted_per_second": 32.72578995148074
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.889989399933256
+    },
+    {
+      "ticket_id": "T11",
+      "subject": "Security: former employee still has access",
+      "body": "A former employee who left last week can still log in. Please revoke access today.",
+      "category": "account",
+      "urgency": "high",
+      "suggested_action": "Revoke access for the former employee",
+      "needs_review": false,
+      "reason": "Former employee still has access to the SaaS, requiring immediate revocation.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Security: former employee still has access\nTicket body: A former employee who left last week can still log in. Please revoke access today.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"account\", \"urgency\": \"high\", \"suggested_action\": \"Revoke access for the former employee\", \"needs_review\": false, \"reason\": \"Former employee still has access to the SaaS, requiring immediate revocation.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 226,
+            "total_tokens": 283,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 217,
+            "prompt_ms": 1325.285,
+            "prompt_per_token_ms": 6.107304147465438,
+            "prompt_per_second": 163.73836571001706,
+            "predicted_n": 57,
+            "predicted_ms": 1721.597,
+            "predicted_per_token_ms": 30.74280357142857,
+            "predicted_per_second": 32.52793772293981
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.08536709996406
+    },
+    {
+      "ticket_id": "T12",
+      "subject": "Typo on settings page",
+      "body": "The word 'Notifcations' is misspelled in settings.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Fix the misspelled word 'Notifcations' on the settings page",
+      "needs_review": false,
+      "reason": "User reports a typo in the settings page wording",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Typo on settings page\nTicket body: The word 'Notifcations' is misspelled in settings.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\":\"feature_request\",\"urgency\":\"low\",\"suggested_action\":\"Fix the misspelled word 'Notifcations' on the settings page\",\"needs_review\":false,\"reason\":\"User reports a typo in the settings page wording\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 221,
+            "total_tokens": 276,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1323.202,
+            "prompt_per_token_ms": 6.241518867924528,
+            "prompt_per_second": 160.2174120051209,
+            "predicted_n": 55,
+            "predicted_ms": 1750.416,
+            "predicted_per_token_ms": 32.41511111111111,
+            "predicted_per_second": 30.849809416732935
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.1111703999340534
+    },
+    {
+      "ticket_id": "T13",
+      "subject": "Payment failed but card is valid",
+      "body": "Checkout says payment failed three times. Bank says card is fine. Orders are being lost.",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "investigate payment failure and card validation",
+      "needs_review": false,
+      "reason": "Payment failed repeatedly with valid card and lost orders, indicating billing or account issue",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Payment failed but card is valid\nTicket body: Checkout says payment failed three times. Bank says card is fine. Orders are being lost.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"investigate payment failure and card validation\", \"needs_review\": false, \"reason\": \"Payment failed repeatedly with valid card and lost orders, indicating billing or account issue\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 226,
+            "total_tokens": 285,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 217,
+            "prompt_ms": 1365.126,
+            "prompt_per_token_ms": 6.290903225806452,
+            "prompt_per_second": 158.95968577259535,
+            "predicted_n": 59,
+            "predicted_ms": 1779.294,
+            "predicted_per_token_ms": 30.67748275862069,
+            "predicted_per_second": 32.59719866418928
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.165463999961503
+    },
+    {
+      "ticket_id": "T14",
+      "subject": "Add export to PDF",
+      "body": "Please add PDF export for reports, CSV is not enough for our auditors.",
+      "category": "feature_request",
+      "urgency": "normal",
+      "suggested_action": "Add PDF export to reports",
+      "needs_review": false,
+      "reason": "Request for PDF export functionality for reports",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Add export to PDF\nTicket body: Please add PDF export for reports, CSV is not enough for our auditors.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"normal\", \"suggested_action\": \"Add PDF export to reports\", \"needs_review\": false, \"reason\": \"Request for PDF export functionality for reports\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 48,
+            "prompt_tokens": 221,
+            "total_tokens": 269,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1358.402,
+            "prompt_per_token_ms": 6.407556603773585,
+            "prompt_per_second": 156.0657301741311,
+            "predicted_n": 48,
+            "predicted_ms": 1455.8,
+            "predicted_per_token_ms": 30.97446808510638,
+            "predicted_per_second": 32.28465448550625
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.8303353000665084
+    },
+    {
+      "ticket_id": "T15",
+      "subject": "(no subject)",
+      "body": "it does not work",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "investigate and resolve",
+      "needs_review": false,
+      "reason": "The ticket states the feature does not work, indicating a technical issue.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: (no subject)\nTicket body: it does not work\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"high\", \"suggested_action\": \"investigate and resolve\", \"needs_review\": false, \"reason\": \"The ticket states the feature does not work, indicating a technical issue.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 209,
+            "total_tokens": 264,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 200,
+            "prompt_ms": 1347.974,
+            "prompt_per_token_ms": 6.73987,
+            "prompt_per_second": 148.37081427386582,
+            "predicted_n": 55,
+            "predicted_ms": 1658.832,
+            "predicted_per_token_ms": 30.719111111111115,
+            "predicted_per_second": 32.5530252611476
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.015551000018604
+    },
+    {
+      "ticket_id": "T16",
+      "subject": "URGENT: meeting room booking",
+      "body": "URGENT please book the big meeting room for next Friday team lunch.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Book the big meeting room for next Friday team lunch",
+      "needs_review": false,
+      "reason": "Trivial meeting room booking request with no urgency cues",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: URGENT: meeting room booking\nTicket body: URGENT please book the big meeting room for next Friday team lunch.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Book the big meeting room for next Friday team lunch\", \"needs_review\": false, \"reason\": \"Trivial meeting room booking request with no urgency cues\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 223,
+            "total_tokens": 280,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 214,
+            "prompt_ms": 1308.229,
+            "prompt_per_token_ms": 6.113219626168225,
+            "prompt_per_second": 163.5799236983739,
+            "predicted_n": 57,
+            "predicted_ms": 1732.656,
+            "predicted_per_token_ms": 30.940285714285714,
+            "predicted_per_second": 32.32032209509563
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.0543374000117183
+    },
+    {
+      "ticket_id": "T17",
+      "subject": "Two-factor codes never arrive",
+      "body": "SMS codes never arrive, I cannot log in since yesterday. Email login also blocked.",
+      "category": "technical",
+      "urgency": "critical",
+      "suggested_action": "Investigate SMS and email login failure",
+      "needs_review": false,
+      "reason": "SMS codes and email login are blocked, causing inability to log in.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Two-factor codes never arrive\nTicket body: SMS codes never arrive, I cannot log in since yesterday. Email login also blocked.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"critical\", \"suggested_action\": \"Investigate SMS and email login failure\", \"needs_review\": false, \"reason\": \"SMS codes and email login are blocked, causing inability to log in.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 60,
+            "prompt_tokens": 223,
+            "total_tokens": 283,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 214,
+            "prompt_ms": 1386.981,
+            "prompt_per_token_ms": 6.481219626168224,
+            "prompt_per_second": 154.2919477628028,
+            "predicted_n": 60,
+            "predicted_ms": 1814.544,
+            "predicted_per_token_ms": 30.75498305084746,
+            "predicted_per_second": 32.51505612429348
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.2241873000748456
+    },
+    {
+      "ticket_id": "T18",
+      "subject": "Refund for cancelled plan",
+      "body": "We cancelled on Dec 1 but were charged on Dec 15. Please refund.",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "Process refund request",
+      "needs_review": false,
+      "reason": "Refund for a cancelled plan with incorrect charge date requires billing review",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Refund for cancelled plan\nTicket body: We cancelled on Dec 1 but were charged on Dec 15. Please refund.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"Process refund request\", \"needs_review\": false, \"reason\": \"Refund for a cancelled plan with incorrect charge date requires billing review\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 224,
+            "total_tokens": 276,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 215,
+            "prompt_ms": 1332.675,
+            "prompt_per_token_ms": 6.198488372093023,
+            "prompt_per_second": 161.32965651790573,
+            "predicted_n": 52,
+            "predicted_ms": 1620.63,
+            "predicted_per_token_ms": 31.777058823529416,
+            "predicted_per_second": 31.469243442365002
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.9888497999636456
+    },
+    {
+      "ticket_id": "T19",
+      "subject": "Slow dashboard",
+      "body": "Dashboard takes 40 seconds to load since Monday. Usable but painful.",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "Investigate and optimize dashboard loading performance",
+      "needs_review": false,
+      "reason": "Dashboard takes 40 seconds to load, causing usability issues despite being usable.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Slow dashboard\nTicket body: Dashboard takes 40 seconds to load since Monday. Usable but painful.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\":\"technical\",\"urgency\":\"high\",\"suggested_action\":\"Investigate and optimize dashboard loading performance\",\"needs_review\":false,\"reason\":\"Dashboard takes 40 seconds to load, causing usability issues despite being usable.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 52,
+            "prompt_tokens": 219,
+            "total_tokens": 271,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 210,
+            "prompt_ms": 1366.913,
+            "prompt_per_token_ms": 6.509109523809524,
+            "prompt_per_second": 153.6308455622267,
+            "predicted_n": 52,
+            "predicted_ms": 1594.854,
+            "predicted_per_token_ms": 31.27164705882353,
+            "predicted_per_second": 31.977848756061682
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.9846890999469906
+    },
+    {
+      "ticket_id": "T20",
+      "subject": "Integrate with Slack",
+      "body": "Slack notifications for new orders would help our team a lot.",
+      "category": "feature_request",
+      "urgency": "normal",
+      "suggested_action": "Add Slack notification integration",
+      "needs_review": false,
+      "reason": "Request for Slack notifications for new orders is a feature wish with no urgent blocking issues.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Integrate with Slack\nTicket body: Slack notifications for new orders would help our team a lot.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"normal\", \"suggested_action\": \"Add Slack notification integration\", \"needs_review\": false, \"reason\": \"Request for Slack notifications for new orders is a feature wish with no urgent blocking issues.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 219,
+            "total_tokens": 278,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 210,
+            "prompt_ms": 1409.566,
+            "prompt_per_token_ms": 6.7122190476190475,
+            "prompt_per_second": 148.9820270920269,
+            "predicted_n": 59,
+            "predicted_ms": 1865.217,
+            "predicted_per_token_ms": 32.15891379310345,
+            "predicted_per_second": 31.095577619118842
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.2884961999952793
+    },
+    {
+      "ticket_id": "T21",
+      "subject": "All product images disappeared",
+      "body": "Every product image shows broken icon since the deploy an hour ago. Store looks empty.",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "Investigate and restore product images",
+      "needs_review": false,
+      "reason": "Product images are broken due to a recent deploy and store appears empty.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: All product images disappeared\nTicket body: Every product image shows broken icon since the deploy an hour ago. Store looks empty.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"high\", \"suggested_action\": \"Investigate and restore product images\", \"needs_review\": false, \"reason\": \"Product images are broken due to a recent deploy and store appears empty.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 222,
+            "total_tokens": 279,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 213,
+            "prompt_ms": 1259.637,
+            "prompt_per_token_ms": 5.913788732394366,
+            "prompt_per_second": 169.0963348964821,
+            "predicted_n": 57,
+            "predicted_ms": 1769.048,
+            "predicted_per_token_ms": 31.590142857142858,
+            "predicted_per_second": 31.65544405804704
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.040196600020863
+    },
+    {
+      "ticket_id": "T22",
+      "subject": "Change email on account",
+      "body": "Please change account email from old to new, I still have access to both.",
+      "category": "account",
+      "urgency": "normal",
+      "suggested_action": "Update account email to new address",
+      "needs_review": false,
+      "reason": "User requests account email change with no urgent blocking or security issues",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Change email on account\nTicket body: Please change account email from old to new, I still have access to both.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"account\", \"urgency\": \"normal\", \"suggested_action\": \"Update account email to new address\", \"needs_review\": false, \"reason\": \"User requests account email change with no urgent blocking or security issues\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 221,
+            "total_tokens": 274,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1329.425,
+            "prompt_per_token_ms": 6.270872641509434,
+            "prompt_per_second": 159.46743893036464,
+            "predicted_n": 53,
+            "predicted_ms": 1605.688,
+            "predicted_per_token_ms": 30.878615384615387,
+            "predicted_per_second": 32.38487178081919
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.9493847999256104
+    },
+    {
+      "ticket_id": "T23",
+      "subject": "Tax invoice for November",
+      "body": "Could you send the VAT invoice for November for our accountant?",
+      "category": "billing",
+      "urgency": "normal",
+      "suggested_action": "Send the VAT invoice for November",
+      "needs_review": false,
+      "reason": "Requesting a specific invoice for the account",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Tax invoice for November\nTicket body: Could you send the VAT invoice for November for our accountant?\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"normal\", \"suggested_action\": \"Send the VAT invoice for November\", \"needs_review\": false, \"reason\": \"Requesting a specific invoice for the account\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 50,
+            "prompt_tokens": 218,
+            "total_tokens": 268,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 209,
+            "prompt_ms": 1302.684,
+            "prompt_per_token_ms": 6.232937799043062,
+            "prompt_per_second": 160.4379880308655,
+            "predicted_n": 50,
+            "predicted_ms": 1523.164,
+            "predicted_per_token_ms": 31.084979591836735,
+            "predicted_per_second": 32.16987796455273
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.8448120000539348
+    },
+    {
+      "ticket_id": "T24",
+      "subject": "App in Vietnamese?",
+      "body": "Is there a Vietnamese language option? Our staff prefers Vietnamese.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Add Vietnamese language option",
+      "needs_review": false,
+      "reason": "User requests a Vietnamese language option for their SaaS.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: App in Vietnamese?\nTicket body: Is there a Vietnamese language option? Our staff prefers Vietnamese.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Add Vietnamese language option\", \"needs_review\": false, \"reason\": \"User requests a Vietnamese language option for their SaaS.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 51,
+            "prompt_tokens": 217,
+            "total_tokens": 268,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 208,
+            "prompt_ms": 1387.162,
+            "prompt_per_token_ms": 6.669048076923077,
+            "prompt_per_second": 149.94643740240866,
+            "predicted_n": 51,
+            "predicted_ms": 1628.064,
+            "predicted_per_token_ms": 32.561280000000004,
+            "predicted_per_second": 30.711323387778368
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.0336886000586674
+    },
+    {
+      "ticket_id": "T25",
+      "subject": "Order status stuck",
+      "body": "One order has been 'processing' for 3 days, customer is asking. Others are fine.",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "Check order status and resolve processing delay",
+      "needs_review": false,
+      "reason": "Order processing stuck for 3 days affects customer satisfaction but workaround may exist",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Order status stuck\nTicket body: One order has been 'processing' for 3 days, customer is asking. Others are fine.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"Check order status and resolve processing delay\", \"needs_review\": false, \"reason\": \"Order processing stuck for 3 days affects customer satisfaction but workaround may exist\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 58,
+            "prompt_tokens": 224,
+            "total_tokens": 282,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 215,
+            "prompt_ms": 1357.942,
+            "prompt_per_token_ms": 6.316009302325582,
+            "prompt_per_second": 158.32782254323087,
+            "predicted_n": 58,
+            "predicted_ms": 1773.552,
+            "predicted_per_token_ms": 31.114947368421053,
+            "predicted_per_second": 32.13889415139787
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.1450865999795496
+    },
+    {
+      "ticket_id": "T26",
+      "subject": "CRITICAL: font looks different",
+      "body": "CRITICAL the dashboard font changed slightly after update, I liked the old one.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Review font change request",
+      "needs_review": false,
+      "reason": "User requests font change, which is a cosmetic issue with no urgency conflict",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: CRITICAL: font looks different\nTicket body: CRITICAL the dashboard font changed slightly after update, I liked the old one.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Review font change request\", \"needs_review\": false, \"reason\": \"User requests font change, which is a cosmetic issue with no urgency conflict\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 54,
+            "prompt_tokens": 225,
+            "total_tokens": 279,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 216,
+            "prompt_ms": 1366.539,
+            "prompt_per_token_ms": 6.326569444444444,
+            "prompt_per_second": 158.0635459361204,
+            "predicted_n": 54,
+            "predicted_ms": 1657.931,
+            "predicted_per_token_ms": 31.281716981132075,
+            "predicted_per_second": 31.967554741421687
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.0693066000239924
+    },
+    {
+      "ticket_id": "T27",
+      "subject": "Account suspended without notice",
+      "body": "Our account was suspended this morning, no email received. Business cannot operate.",
+      "category": "account",
+      "urgency": "critical",
+      "suggested_action": "Contact account support immediately",
+      "needs_review": false,
+      "reason": "Account suspended without notice blocks business operations",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Account suspended without notice\nTicket body: Our account was suspended this morning, no email received. Business cannot operate.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"account\", \"urgency\": \"critical\", \"suggested_action\": \"Contact account support immediately\", \"needs_review\": false, \"reason\": \"Account suspended without notice blocks business operations\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 47,
+            "prompt_tokens": 220,
+            "total_tokens": 267,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 211,
+            "prompt_ms": 1355.549,
+            "prompt_per_token_ms": 6.424402843601896,
+            "prompt_per_second": 155.6564904699129,
+            "predicted_n": 47,
+            "predicted_ms": 1446.811,
+            "predicted_per_token_ms": 31.45241304347826,
+            "predicted_per_second": 31.794062942568175
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.817671100026928
+    },
+    {
+      "ticket_id": "T28",
+      "subject": "Discount code not applying",
+      "body": "Promo code WELCOME10 says invalid at checkout for new customers.",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "Verify discount code with support team",
+      "needs_review": false,
+      "reason": "Promo code appears invalid at checkout for new customers.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Discount code not applying\nTicket body: Promo code WELCOME10 says invalid at checkout for new customers.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"Verify discount code with support team\", \"needs_review\": false, \"reason\": \"Promo code appears invalid at checkout for new customers.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 221,
+            "total_tokens": 274,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1307.357,
+            "prompt_per_token_ms": 6.166778301886792,
+            "prompt_per_second": 162.1592265922774,
+            "predicted_n": 53,
+            "predicted_ms": 1654.057,
+            "predicted_per_token_ms": 31.808788461538462,
+            "predicted_per_second": 31.43785250447838
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.9719037000322714
+    },
+    {
+      "ticket_id": "T29",
+      "subject": "Bulk import failing at row 500",
+      "body": "CSV import fails at row 500 with no error message. Smaller files work.",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "Investigate and resolve CSV import failure at row 500",
+      "needs_review": false,
+      "reason": "CSV import fails at row 500 with no error message, though smaller files work.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Bulk import failing at row 500\nTicket body: CSV import fails at row 500 with no error message. Smaller files work.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"high\", \"suggested_action\": \"Investigate and resolve CSV import failure at row 500\", \"needs_review\": false, \"reason\": \"CSV import fails at row 500 with no error message, though smaller files work.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 69,
+            "prompt_tokens": 230,
+            "total_tokens": 299,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 221,
+            "prompt_ms": 1366.319,
+            "prompt_per_token_ms": 6.182438914027149,
+            "prompt_per_second": 161.74846430445598,
+            "predicted_n": 69,
+            "predicted_ms": 2068.69,
+            "predicted_per_token_ms": 30.421911764705882,
+            "predicted_per_second": 32.8710439940252
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.45129979995545
+    },
+    {
+      "ticket_id": "T30",
+      "subject": "How many seats do we have?",
+      "body": "How many seats are included in our current plan?",
+      "category": "account",
+      "urgency": "normal",
+      "suggested_action": "Check current plan seats",
+      "needs_review": false,
+      "reason": "User asking about seat count in current plan",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: How many seats do we have?\nTicket body: How many seats are included in our current plan?\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\":\"account\",\"urgency\":\"normal\",\"suggested_action\":\"Check current plan seats\",\"needs_review\":false,\"reason\":\"User asking about seat count in current plan\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 218,
+            "total_tokens": 257,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 209,
+            "prompt_ms": 1286.746,
+            "prompt_per_token_ms": 6.156679425837321,
+            "prompt_per_second": 162.42521834145978,
+            "predicted_n": 39,
+            "predicted_ms": 1226.337,
+            "predicted_per_token_ms": 32.272026315789475,
+            "predicted_per_second": 30.986588515228686
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.528196599916555
+    },
+    {
+      "ticket_id": "T31",
+      "subject": "Webhook deliveries failing",
+      "body": "Webhooks to our server started failing with timeouts since 08:00. Orders not syncing to ERP.",
+      "category": "technical",
+      "urgency": "critical",
+      "suggested_action": "Investigate webhook delivery failures and resolve timeouts",
+      "needs_review": false,
+      "reason": "Webhooks to server failing with timeouts and orders not syncing to ERP indicates service disruption.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Webhook deliveries failing\nTicket body: Webhooks to our server started failing with timeouts since 08:00. Orders not syncing to ERP.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"critical\", \"suggested_action\": \"Investigate webhook delivery failures and resolve timeouts\", \"needs_review\": false, \"reason\": \"Webhooks to server failing with timeouts and orders not syncing to ERP indicates service disruption.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 68,
+            "prompt_tokens": 231,
+            "total_tokens": 299,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 222,
+            "prompt_ms": 1346.166,
+            "prompt_per_token_ms": 6.063810810810811,
+            "prompt_per_second": 164.91279678732045,
+            "predicted_n": 68,
+            "predicted_ms": 2056.476,
+            "predicted_per_token_ms": 30.693671641791045,
+            "predicted_per_second": 32.58000579632342
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.4143964000977576
+    },
+    {
+      "ticket_id": "T32",
+      "subject": "Price increase complaint",
+      "body": "The new pricing is too high for a small shop like ours. Any loyalty discount?",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "investigate pricing and offer loyalty discount options",
+      "needs_review": false,
+      "reason": "User reports price increase is too high and requests loyalty discount, indicating money issue but workaround may exist.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Price increase complaint\nTicket body: The new pricing is too high for a small shop like ours. Any loyalty discount?\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"investigate pricing and offer loyalty discount options\", \"needs_review\": false, \"reason\": \"User reports price increase is too high and requests loyalty discount, indicating money issue but workaround may exist.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 66,
+            "prompt_tokens": 221,
+            "total_tokens": 287,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1313.168,
+            "prompt_per_token_ms": 6.194188679245283,
+            "prompt_per_second": 161.4416434150086,
+            "predicted_n": 66,
+            "predicted_ms": 1989.147,
+            "predicted_per_token_ms": 30.602261538461537,
+            "predicted_per_second": 32.67732349595077
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.3134745999705046
+    },
+    {
+      "ticket_id": "T33",
+      "subject": "Add barcode scanning",
+      "body": "Barcode scanning in the mobile app would speed up stock checks.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Add barcode scanning to the mobile app",
+      "needs_review": false,
+      "reason": "User requests a feature to speed up stock checks",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Add barcode scanning\nTicket body: Barcode scanning in the mobile app would speed up stock checks.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Add barcode scanning to the mobile app\", \"needs_review\": false, \"reason\": \"User requests a feature to speed up stock checks\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 218,
+            "total_tokens": 271,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 209,
+            "prompt_ms": 1366.221,
+            "prompt_per_token_ms": 6.536942583732057,
+            "prompt_per_second": 152.9767146018104,
+            "predicted_n": 53,
+            "predicted_ms": 1603.358,
+            "predicted_per_token_ms": 30.83380769230769,
+            "predicted_per_second": 32.43193347960967
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.9796142999548465
+    },
+    {
+      "ticket_id": "T34",
+      "subject": "Login page blank on Safari",
+      "body": "Login page is blank on Safari 17, works on Chrome. Half our staff uses Safari.",
+      "category": "technical",
+      "urgency": "high",
+      "suggested_action": "Investigate Safari compatibility issue on login page",
+      "needs_review": false,
+      "reason": "Login page blank on Safari while working on Chrome, affecting half the staff using Safari",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Login page blank on Safari\nTicket body: Login page is blank on Safari 17, works on Chrome. Half our staff uses Safari.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"high\", \"suggested_action\": \"Investigate Safari compatibility issue on login page\", \"needs_review\": false, \"reason\": \"Login page blank on Safari while working on Chrome, affecting half the staff using Safari\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 61,
+            "prompt_tokens": 226,
+            "total_tokens": 287,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 217,
+            "prompt_ms": 1359.262,
+            "prompt_per_token_ms": 6.263880184331797,
+            "prompt_per_second": 159.64545466584073,
+            "predicted_n": 61,
+            "predicted_ms": 1851.189,
+            "predicted_per_token_ms": 30.853150000000003,
+            "predicted_per_second": 32.41160140860819
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.2317187000298873
+    },
+    {
+      "ticket_id": "T35",
+      "subject": "Missing fields",
+      "body": "",
+      "category": "other",
+      "urgency": "low",
+      "suggested_action": "Request support review",
+      "needs_review": true,
+      "reason": "Missing fields and no urgency cues indicate trivial issue",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Missing fields\nTicket body: (empty)\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\":\"other\",\"urgency\":\"low\",\"suggested_action\":\"Request support review\",\"needs_review\":true,\"reason\":\"Missing fields and no urgency cues indicate trivial issue\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 206,
+            "total_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 197,
+            "prompt_ms": 1202.537,
+            "prompt_per_token_ms": 6.104248730964467,
+            "prompt_per_second": 163.8203232000346,
+            "predicted_n": 39,
+            "predicted_ms": 1169.722,
+            "predicted_per_token_ms": 30.78215789473684,
+            "predicted_per_second": 32.48635145786777
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.3924847999587655
+    },
+    {
+      "ticket_id": "T36",
+      "subject": "Delete my account and data",
+      "body": "Please delete my account and all personal data under GDPR.",
+      "category": "account",
+      "urgency": "high",
+      "suggested_action": "Request account deletion process",
+      "needs_review": false,
+      "reason": "User requests account deletion and data removal under GDPR",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Delete my account and data\nTicket body: Please delete my account and all personal data under GDPR.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"account\", \"urgency\": \"high\", \"suggested_action\": \"Request account deletion process\", \"needs_review\": false, \"reason\": \"User requests account deletion and data removal under GDPR\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 49,
+            "prompt_tokens": 218,
+            "total_tokens": 267,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 209,
+            "prompt_ms": 1307.199,
+            "prompt_per_token_ms": 6.25454066985646,
+            "prompt_per_second": 159.88384324039416,
+            "predicted_n": 49,
+            "predicted_ms": 1474.33,
+            "predicted_per_token_ms": 30.715208333333333,
+            "predicted_per_second": 32.5571615581315
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 2.7929230000590906
+    },
+    {
+      "ticket_id": "T37",
+      "subject": "Double-counted revenue in report",
+      "body": "Revenue report counts refunded orders twice, numbers do not match bank.",
+      "category": "billing",
+      "urgency": "high",
+      "suggested_action": "Review double-counted revenue in report",
+      "needs_review": false,
+      "reason": "Revenue report incorrectly counts refunded orders twice, causing numbers to mismatch bank",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Double-counted revenue in report\nTicket body: Revenue report counts refunded orders twice, numbers do not match bank.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"billing\", \"urgency\": \"high\", \"suggested_action\": \"Review double-counted revenue in report\", \"needs_review\": false, \"reason\": \"Revenue report incorrectly counts refunded orders twice, causing numbers to mismatch bank\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 221,
+            "total_tokens": 280,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 212,
+            "prompt_ms": 1386.339,
+            "prompt_per_token_ms": 6.539334905660377,
+            "prompt_per_second": 152.92075026382437,
+            "predicted_n": 59,
+            "predicted_ms": 1755.244,
+            "predicted_per_token_ms": 30.262827586206896,
+            "predicted_per_second": 33.04383891926137
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.175518300035037
+    },
+    {
+      "ticket_id": "T38",
+      "subject": "Training session request",
+      "body": "Can we book a training session for new staff next month?",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Request booking of training session",
+      "needs_review": false,
+      "reason": "Request to book a training session for new staff is a feature wish with no urgency cues.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Training session request\nTicket body: Can we book a training session for new staff next month?\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Request booking of training session\", \"needs_review\": false, \"reason\": \"Request to book a training session for new staff is a feature wish with no urgency cues.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 59,
+            "prompt_tokens": 216,
+            "total_tokens": 275,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 207,
+            "prompt_ms": 1366.641,
+            "prompt_per_token_ms": 6.602130434782609,
+            "prompt_per_second": 151.46625924438092,
+            "predicted_n": 59,
+            "predicted_ms": 1802.11,
+            "predicted_per_token_ms": 31.070862068965514,
+            "predicted_per_second": 32.18449484215725
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.184965700027533
+    },
+    {
+      "ticket_id": "T39",
+      "subject": "Payment gateway down for one bank",
+      "body": "Customers paying with Bank X all fail, other banks work. About 30% of orders affected.",
+      "category": "technical",
+      "urgency": "critical",
+      "suggested_action": "Investigate payment gateway failure for Bank X",
+      "needs_review": false,
+      "reason": "Payment gateway down is blocking customers' payments and affecting 30% of orders.",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Payment gateway down for one bank\nTicket body: Customers paying with Bank X all fail, other banks work. About 30% of orders affected.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"technical\", \"urgency\": \"critical\", \"suggested_action\": \"Investigate payment gateway failure for Bank X\", \"needs_review\": false, \"reason\": \"Payment gateway down is blocking customers' payments and affecting 30% of orders.\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 63,
+            "prompt_tokens": 228,
+            "total_tokens": 291,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 219,
+            "prompt_ms": 1391.855,
+            "prompt_per_token_ms": 6.3555022831050225,
+            "prompt_per_second": 157.34397620441786,
+            "predicted_n": 63,
+            "predicted_ms": 1927.52,
+            "predicted_per_token_ms": 31.089032258064517,
+            "predicted_per_second": 32.16568440275587
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.3416874000104144
+    },
+    {
+      "ticket_id": "T40",
+      "subject": "Suggestion: keyboard shortcuts",
+      "body": "Keyboard shortcuts for approving orders would save clicks.",
+      "category": "feature_request",
+      "urgency": "low",
+      "suggested_action": "Implement keyboard shortcuts for approving orders",
+      "needs_review": false,
+      "reason": "Feature suggestion for saving clicks, no urgency cues indicating conflict",
+      "prompt": "You triage support tickets for a small SaaS. Reply with ONE JSON object only, no markdown.\nFields: \"category\" one of ['billing', 'account', 'technical', 'feature_request', 'other']; \"urgency\" one of ['critical', 'high', 'normal', 'low'];\n\"suggested_action\" short imperative phrase; \"needs_review\" true if context is missing or urgency cues conflict;\n\"reason\" one short sentence.\nUrgency guide: critical = service down, revenue blocked, security access, account suspended.\nhigh = user blocked or money wrong but workaround may exist. normal = real issue, not blocking. low = question, cosmetic, feature wish.\nIgnore shouting words like URGENT/CRITICAL if the content says no rush or is trivial.\n\nTicket subject: Suggestion: keyboard shortcuts\nTicket body: Keyboard shortcuts for approving orders would save clicks.\nJSON:",
+      "attempts": [
+        {
+          "raw": "{\"category\": \"feature_request\", \"urgency\": \"low\", \"suggested_action\": \"Implement keyboard shortcuts for approving orders\", \"needs_review\": false, \"reason\": \"Feature suggestion for saving clicks, no urgency cues indicating conflict\"}",
+          "finish": "stop",
+          "usage": {
+            "completion_tokens": 56,
+            "prompt_tokens": 218,
+            "total_tokens": 274,
+            "prompt_tokens_details": {
+              "cached_tokens": 9
+            }
+          },
+          "timings": {
+            "cache_n": 9,
+            "prompt_n": 209,
+            "prompt_ms": 1358.053,
+            "prompt_per_token_ms": 6.4978612440191394,
+            "prompt_per_second": 153.8967919514187,
+            "predicted_n": 56,
+            "predicted_ms": 1716.349,
+            "predicted_per_token_ms": 31.206345454545453,
+            "predicted_per_second": 32.04476478851329
+          },
+          "valid": true
+        }
+      ],
+      "latency_s": 3.090470500057563
+    }
+  ],
+  "wall_s": 123.54224339989014
+}

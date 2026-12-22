@@ -1,0 +1,396 @@
+{
+  "runtime": {
+    "utc": "2026-12-22T18:45:39.525Z",
+    "harness": "9f77f678277b483671c6e49aefe53f853eefc379",
+    "node": "v24.19.0",
+    "os": "10.0.26300",
+    "cpu": "AMD Ryzen 7 H 255 w/ Radeon 780M Graphics",
+    "logical": 16,
+    "ram_bytes": 33580437504,
+    "runtime": "f0a99aabf082d42a7eb5cb3a605e8909a60cb547",
+    "repo": "XHToken/Spark-X2.6-1.7B-GGUF",
+    "revision": "547ea7e236a6021ff027eab8e393f1bc38b6de81",
+    "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "size": 1768720512,
+    "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+    "gateway": "LocalModelService / LocalModelGateway on 127.0.0.1",
+    "load_s": 3.5436718000000003
+  },
+  "settings": {
+    "device": "none",
+    "gpuLayers": 0,
+    "threads": 4,
+    "contextWindow": 2048,
+    "outputTokenLimit": 220,
+    "kvCache": "f16",
+    "generationAcceleration": false
+  },
+  "temperature": 0,
+  "thinking": false,
+  "wall_s": 229.36770219996106,
+  "sum_case_s": 229.21599579998292,
+  "median_case_s": 3.750498199951835,
+  "p95_nearest_rank_s": 4.234435599995777,
+  "cases": [
+    {
+      "ticket_id": "E01",
+      "latency_s": 4.0440405999543145,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E02",
+      "latency_s": 3.7849324999842793,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E03",
+      "latency_s": 3.5476152000483125,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E04",
+      "latency_s": 3.4502779999747872,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E05",
+      "latency_s": 3.6143660000525415,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E06",
+      "latency_s": 3.6968086999841034,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E07",
+      "latency_s": 6.794713599956594,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E08",
+      "latency_s": 4.556819100049324,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E09",
+      "latency_s": 4.048979300074279,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E10",
+      "latency_s": 3.6224041000241414,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E11",
+      "latency_s": 3.6245048999553546,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E12",
+      "latency_s": 3.6270285000791773,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E13",
+      "latency_s": 4.376944000017829,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E14",
+      "latency_s": 3.828824899974279,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E15",
+      "latency_s": 3.5963476001052186,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E16",
+      "latency_s": 3.5886000000173226,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E17",
+      "latency_s": 3.9165410000132397,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E18",
+      "latency_s": 3.6205719000427052,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E19",
+      "latency_s": 3.81219909992069,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E20",
+      "latency_s": 3.825961900060065,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E21",
+      "latency_s": 3.66078900010325,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E22",
+      "latency_s": 3.9447585000889376,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E23",
+      "latency_s": 3.4136621999787167,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E24",
+      "latency_s": 3.886354099959135,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E25",
+      "latency_s": 3.5339563000015914,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E26",
+      "latency_s": 3.5310043999925256,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E27",
+      "latency_s": 3.771003199974075,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E28",
+      "latency_s": 3.5578801999799907,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E29",
+      "latency_s": 3.5224685000721365,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E30",
+      "latency_s": 3.3245363000314683,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E31",
+      "latency_s": 3.7952976999804378,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E32",
+      "latency_s": 3.7249301000265405,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E33",
+      "latency_s": 3.462692999979481,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E34",
+      "latency_s": 4.234435599995777,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E35",
+      "latency_s": 3.8158496000105515,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E36",
+      "latency_s": 3.991024099988863,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E37",
+      "latency_s": 4.1639099000021815,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E38",
+      "latency_s": 3.7590587999438867,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E39",
+      "latency_s": 3.9651982000796124,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "E40",
+      "latency_s": 3.62992179999128,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V01",
+      "latency_s": 3.689773799967952,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V02",
+      "latency_s": 3.6415465999161825,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V03",
+      "latency_s": 3.782073299982585,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V04",
+      "latency_s": 3.649197799968533,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V05",
+      "latency_s": 3.687058600015007,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V06",
+      "latency_s": 3.8343319999985397,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V07",
+      "latency_s": 3.888663599966094,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V08",
+      "latency_s": 3.6138199999695644,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V09",
+      "latency_s": 3.904050500015728,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V10",
+      "latency_s": 3.7303394000045955,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V11",
+      "latency_s": 3.7419375999597833,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V12",
+      "latency_s": 3.932940599974245,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V13",
+      "latency_s": 3.8699555000057444,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V14",
+      "latency_s": 3.7920400999719277,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V15",
+      "latency_s": 3.5845490999054164,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V16",
+      "latency_s": 4.086430900031701,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V17",
+      "latency_s": 4.023916800040752,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V18",
+      "latency_s": 3.7112277999985963,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V19",
+      "latency_s": 3.551020099897869,
+      "attempt_count": 1,
+      "parsed_final": true
+    },
+    {
+      "ticket_id": "V20",
+      "latency_s": 3.833909299923107,
+      "attempt_count": 1,
+      "parsed_final": true
+    }
+  ]
+}

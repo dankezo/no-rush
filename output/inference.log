@@ -1,0 +1,127 @@
+[local-model] DSpark D3 回退，生成加速已关闭 none
+[local-model] 0.00.576.743 I load_tensors: offloaded 0/29 layers to GPU
+[local-model] 0.01.773.184 I llama_context: token32 unavailable for context, cache types, or layer placement; using ordinary KV
+[local-model] 0.01.781.284 I llama_kv_cache:        CPU KV buffer size =    28.00 MiB
+[local-model] 0.01.794.459 I llama_kv_cache:        CPU KV buffer size =    42.00 MiB
+[local-model] spark-x2.6-1.7b device=CPU selected=none driver=unknown preferred=default layout=default swa=default dspark=off reason=none
+SparkACEHarness spark-x2.6-1.7b ready 5.875 s
+[local-model] 0.07.312.652 I slot print_timing: id  0 | task 0 | prompt eval time =    2306.54 ms /   364 tokens (    6.34 ms per token,   157.81 tokens per second)
+[local-model] 0.07.312.661 I slot print_timing: id  0 | task 0 |        eval time =    2607.48 ms /    82 tokens (   32.19 ms per token,    31.06 tokens per second)
+T01 technical critical True 4.951
+[local-model] 0.12.053.692 I slot print_timing: id  0 | task 85 | prompt eval time =    2067.83 ms /   347 tokens (    5.96 ms per token,   167.81 tokens per second)
+[local-model] 0.12.053.706 I slot print_timing: id  0 | task 85 |        eval time =    2645.88 ms /    83 tokens (   32.27 ms per token,    30.99 tokens per second)
+T02 billing high True 4.734
+[local-model] 0.16.035.235 I slot print_timing: id  0 | task 171 | prompt eval time =    2066.45 ms /   343 tokens (    6.02 ms per token,   165.99 tokens per second)
+[local-model] 0.16.035.248 I slot print_timing: id  0 | task 171 |        eval time =    1886.86 ms /    60 tokens (   31.98 ms per token,    31.27 tokens per second)
+T03 feature_request low False 3.979
+[local-model] 0.20.475.045 I slot print_timing: id  0 | task 234 | prompt eval time =    2267.01 ms /   349 tokens (    6.50 ms per token,   153.95 tokens per second)
+[local-model] 0.20.475.059 I slot print_timing: id  0 | task 234 |        eval time =    2160.93 ms /    69 tokens (   31.78 ms per token,    31.47 tokens per second)
+T04 account low False 4.438
+[local-model] 0.25.291.906 I slot print_timing: id  0 | task 306 | prompt eval time =    2171.73 ms /   347 tokens (    6.26 ms per token,   159.78 tokens per second)
+[local-model] 0.25.291.918 I slot print_timing: id  0 | task 306 |        eval time =    2629.78 ms /    82 tokens (   32.47 ms per token,    30.80 tokens per second)
+T05 technical critical True 4.815
+[local-model] 0.29.424.821 I slot print_timing: id  0 | task 391 | prompt eval time =    2075.43 ms /   338 tokens (    6.14 ms per token,   162.86 tokens per second)
+[local-model] 0.29.424.831 I slot print_timing: id  0 | task 391 |        eval time =    2043.18 ms /    65 tokens (   31.92 ms per token,    31.32 tokens per second)
+T06 feature_request low False 4.132
+[local-model] 0.34.110.962 I slot print_timing: id  0 | task 459 | prompt eval time =    2166.38 ms /   347 tokens (    6.24 ms per token,   160.18 tokens per second)
+[local-model] 0.34.110.974 I slot print_timing: id  0 | task 459 |        eval time =    2502.56 ms /    80 tokens (   31.68 ms per token,    31.57 tokens per second)
+T07 account critical True 4.683
+[local-model] 0.38.244.037 I slot print_timing: id  0 | task 542 | prompt eval time =    2161.03 ms /   340 tokens (    6.36 ms per token,   157.33 tokens per second)
+[local-model] 0.38.244.051 I slot print_timing: id  0 | task 542 |        eval time =    1925.14 ms /    62 tokens (   31.56 ms per token,    31.69 tokens per second)
+T08 billing normal False 4.13
+[local-model] 0.42.813.028 I slot print_timing: id  0 | task 607 | prompt eval time =    2124.62 ms /   344 tokens (    6.18 ms per token,   161.91 tokens per second)
+[local-model] 0.42.813.039 I slot print_timing: id  0 | task 607 |        eval time =    2425.62 ms /    77 tokens (   31.92 ms per token,    31.33 tokens per second)
+T09 technical high True 4.566
+[local-model] 0.47.402.186 I slot print_timing: id  0 | task 687 | prompt eval time =    2117.75 ms /   335 tokens (    6.32 ms per token,   158.19 tokens per second)
+[local-model] 0.47.402.197 I slot print_timing: id  0 | task 687 |        eval time =    2453.19 ms /    78 tokens (   31.86 ms per token,    31.39 tokens per second)
+T10 billing normal False 4.586
+[local-model] 0.51.544.990 I slot print_timing: id  0 | task 768 | prompt eval time =    2127.94 ms /   345 tokens (    6.17 ms per token,   162.13 tokens per second)
+[local-model] 0.51.545.005 I slot print_timing: id  0 | task 768 |        eval time =    1996.54 ms /    63 tokens (   32.20 ms per token,    31.05 tokens per second)
+T11 account critical True 4.141
+[local-model] 0.56.155.431 I slot print_timing: id  0 | task 834 | prompt eval time =    2182.12 ms /   340 tokens (    6.42 ms per token,   155.81 tokens per second)
+[local-model] 0.56.155.442 I slot print_timing: id  0 | task 834 |        eval time =    2392.78 ms /    76 tokens (   31.90 ms per token,    31.34 tokens per second)
+T12 technical low False 4.608
+[local-model] 1.00.434.439 I slot print_timing: id  0 | task 913 | prompt eval time =    2073.71 ms /   345 tokens (    6.01 ms per token,   166.37 tokens per second)
+[local-model] 1.00.434.450 I slot print_timing: id  0 | task 913 |        eval time =    2190.16 ms /    69 tokens (   32.21 ms per token,    31.05 tokens per second)
+T13 billing critical True 4.276
+[local-model] 1.04.534.867 I slot print_timing: id  0 | task 985 | prompt eval time =    2111.10 ms /   340 tokens (    6.21 ms per token,   161.05 tokens per second)
+[local-model] 1.04.534.879 I slot print_timing: id  0 | task 985 |        eval time =    1949.02 ms /    62 tokens (   31.95 ms per token,    31.30 tokens per second)
+T14 feature_request low False 4.097
+[local-model] 1.08.794.647 I slot print_timing: id  0 | task 1050 | prompt eval time =    2106.02 ms /   328 tokens (    6.42 ms per token,   155.74 tokens per second)
+[local-model] 1.08.794.658 I slot print_timing: id  0 | task 1050 |        eval time =    2127.90 ms /    67 tokens (   32.24 ms per token,    31.02 tokens per second)
+T15 technical high True 4.255
+[local-model] 1.13.096.120 I slot print_timing: id  0 | task 1120 | prompt eval time =    2122.50 ms /   342 tokens (    6.21 ms per token,   161.13 tokens per second)
+[local-model] 1.13.096.133 I slot print_timing: id  0 | task 1120 |        eval time =    2157.32 ms /    69 tokens (   31.73 ms per token,    31.52 tokens per second)
+T16 feature_request low False 4.298
+[local-model] 1.17.478.442 I slot print_timing: id  0 | task 1192 | prompt eval time =    2071.58 ms /   342 tokens (    6.06 ms per token,   165.09 tokens per second)
+[local-model] 1.17.478.452 I slot print_timing: id  0 | task 1192 |        eval time =    2287.81 ms /    72 tokens (   32.22 ms per token,    31.03 tokens per second)
+T17 technical critical True 4.379
+[local-model] 1.22.055.369 I slot print_timing: id  0 | task 1267 | prompt eval time =    2058.24 ms /   343 tokens (    6.00 ms per token,   166.65 tokens per second)
+[local-model] 1.22.055.379 I slot print_timing: id  0 | task 1267 |        eval time =    2494.43 ms /    77 tokens (   32.82 ms per token,    30.47 tokens per second)
+T18 billing high True 4.574
+[local-model] 1.26.653.991 I slot print_timing: id  0 | task 1347 | prompt eval time =    2172.12 ms /   338 tokens (    6.43 ms per token,   155.61 tokens per second)
+[local-model] 1.26.654.004 I slot print_timing: id  0 | task 1347 |        eval time =    2401.18 ms /    77 tokens (   31.59 ms per token,    31.65 tokens per second)
+T19 technical high False 4.594
+[local-model] 1.31.070.976 I slot print_timing: id  0 | task 1427 | prompt eval time =    2141.65 ms /   338 tokens (    6.34 ms per token,   157.82 tokens per second)
+[local-model] 1.31.070.986 I slot print_timing: id  0 | task 1427 |        eval time =    2261.70 ms /    72 tokens (   31.85 ms per token,    31.39 tokens per second)
+T20 feature_request low False 4.414
+[local-model] 1.35.614.474 I slot print_timing: id  0 | task 1502 | prompt eval time =    2113.76 ms /   341 tokens (    6.20 ms per token,   161.32 tokens per second)
+[local-model] 1.35.614.484 I slot print_timing: id  0 | task 1502 |        eval time =    2411.97 ms /    76 tokens (   32.16 ms per token,    31.09 tokens per second)
+T21 technical high True 4.54
+[local-model] 1.39.774.885 I slot print_timing: id  0 | task 1581 | prompt eval time =    2080.66 ms /   340 tokens (    6.12 ms per token,   163.41 tokens per second)
+[local-model] 1.39.774.898 I slot print_timing: id  0 | task 1581 |        eval time =    2061.77 ms /    66 tokens (   31.72 ms per token,    31.53 tokens per second)
+T22 account normal False 4.156
+[local-model] 1.43.837.019 I slot print_timing: id  0 | task 1650 | prompt eval time =    2145.88 ms /   337 tokens (    6.37 ms per token,   157.04 tokens per second)
+[local-model] 1.43.837.028 I slot print_timing: id  0 | task 1650 |        eval time =    1899.35 ms /    61 tokens (   31.66 ms per token,    31.59 tokens per second)
+T23 billing normal False 4.059
+[local-model] 1.48.209.506 I slot print_timing: id  0 | task 1714 | prompt eval time =    2143.99 ms /   336 tokens (    6.38 ms per token,   156.72 tokens per second)
+[local-model] 1.48.209.516 I slot print_timing: id  0 | task 1714 |        eval time =    2204.91 ms /    71 tokens (   31.50 ms per token,    31.75 tokens per second)
+T24 feature_request low False 4.368
+[local-model] 1.52.748.389 I slot print_timing: id  0 | task 1788 | prompt eval time =    2124.76 ms /   343 tokens (    6.19 ms per token,   161.43 tokens per second)
+[local-model] 1.52.748.400 I slot print_timing: id  0 | task 1788 |        eval time =    2394.10 ms /    75 tokens (   32.35 ms per token,    30.91 tokens per second)
+T25 technical high True 4.535
+[local-model] 1.57.300.423 I slot print_timing: id  0 | task 1866 | prompt eval time =    2131.02 ms /   344 tokens (    6.19 ms per token,   161.43 tokens per second)
+[local-model] 1.57.300.433 I slot print_timing: id  0 | task 1866 |        eval time =    2408.82 ms /    77 tokens (   31.70 ms per token,    31.55 tokens per second)
+T26 feature_request low False 4.549
+[local-model] 2.01.468.734 I slot print_timing: id  0 | task 1946 | prompt eval time =    2047.13 ms /   339 tokens (    6.04 ms per token,   165.60 tokens per second)
+[local-model] 2.01.468.744 I slot print_timing: id  0 | task 1946 |        eval time =    2107.28 ms /    67 tokens (   31.93 ms per token,    31.32 tokens per second)
+T27 account critical True 4.164
+[local-model] 2.06.335.761 I slot print_timing: id  0 | task 2016 | prompt eval time =    2167.53 ms /   340 tokens (    6.38 ms per token,   156.86 tokens per second)
+[local-model] 2.06.335.773 I slot print_timing: id  0 | task 2016 |        eval time =    2681.07 ms /    86 tokens (   31.54 ms per token,    31.70 tokens per second)
+T28 billing high True 4.864
+[local-model] 2.11.246.602 I slot print_timing: id  0 | task 2105 | prompt eval time =    2162.82 ms /   349 tokens (    6.20 ms per token,   161.36 tokens per second)
+[local-model] 2.11.246.612 I slot print_timing: id  0 | task 2105 |        eval time =    2735.22 ms /    88 tokens (   31.44 ms per token,    31.81 tokens per second)
+T29 technical high True 4.907
+[local-model] 2.15.822.025 I slot print_timing: id  0 | task 2196 | prompt eval time =    2117.05 ms /   337 tokens (    6.28 ms per token,   159.18 tokens per second)
+[local-model] 2.15.822.034 I slot print_timing: id  0 | task 2196 |        eval time =    2432.95 ms /    77 tokens (   32.01 ms per token,    31.24 tokens per second)
+T30 account normal False 4.572
+[local-model] 2.20.608.697 I slot print_timing: id  0 | task 2276 | prompt eval time =    2153.93 ms /   350 tokens (    6.15 ms per token,   162.49 tokens per second)
+[local-model] 2.20.608.710 I slot print_timing: id  0 | task 2276 |        eval time =    2612.82 ms /    81 tokens (   32.66 ms per token,    30.62 tokens per second)
+T31 technical critical False 4.781
+[local-model] 2.24.872.745 I slot print_timing: id  0 | task 2360 | prompt eval time =    2080.91 ms /   340 tokens (    6.12 ms per token,   163.39 tokens per second)
+[local-model] 2.24.872.756 I slot print_timing: id  0 | task 2360 |        eval time =    2159.83 ms /    70 tokens (   31.30 ms per token,    31.95 tokens per second)
+T32 billing high True 4.26
+[local-model] 2.29.142.201 I slot print_timing: id  0 | task 2433 | prompt eval time =    2067.75 ms /   337 tokens (    6.14 ms per token,   162.98 tokens per second)
+[local-model] 2.29.142.211 I slot print_timing: id  0 | task 2433 |        eval time =    2188.14 ms /    70 tokens (   31.71 ms per token,    31.53 tokens per second)
+T33 feature_request low False 4.265
+[local-model] 2.33.655.500 I slot print_timing: id  0 | task 2506 | prompt eval time =    2138.72 ms /   345 tokens (    6.20 ms per token,   161.31 tokens per second)
+[local-model] 2.33.655.510 I slot print_timing: id  0 | task 2506 |        eval time =    2355.19 ms /    75 tokens (   31.83 ms per token,    31.42 tokens per second)
+T34 technical high True 4.509
+[local-model] 2.37.491.274 I slot print_timing: id  0 | task 2584 | prompt eval time =    1948.18 ms /   325 tokens (    5.99 ms per token,   166.82 tokens per second)
+[local-model] 2.37.491.284 I slot print_timing: id  0 | task 2584 |        eval time =    1864.96 ms /    59 tokens (   32.15 ms per token,    31.10 tokens per second)
+T35 other low True 3.831
+[local-model] 2.41.801.564 I slot print_timing: id  0 | task 2646 | prompt eval time =    2087.08 ms /   337 tokens (    6.19 ms per token,   161.47 tokens per second)
+[local-model] 2.41.801.575 I slot print_timing: id  0 | task 2646 |        eval time =    2201.87 ms /    70 tokens (   31.91 ms per token,    31.34 tokens per second)
+T36 account high True 4.305
+[local-model] 2.46.657.480 I slot print_timing: id  0 | task 2719 | prompt eval time =    2117.27 ms /   340 tokens (    6.23 ms per token,   160.58 tokens per second)
+[local-model] 2.46.657.490 I slot print_timing: id  0 | task 2719 |        eval time =    2700.08 ms /    86 tokens (   31.77 ms per token,    31.48 tokens per second)
+T37 billing high True 4.851
+[local-model] 2.50.963.440 I slot print_timing: id  0 | task 2808 | prompt eval time =    2168.93 ms /   335 tokens (    6.47 ms per token,   154.45 tokens per second)
+[local-model] 2.50.963.450 I slot print_timing: id  0 | task 2808 |        eval time =    2113.22 ms /    67 tokens (   32.02 ms per token,    31.23 tokens per second)
+T38 feature_request low False 4.302
+[local-model] 2.55.739.875 I slot print_timing: id  0 | task 2878 | prompt eval time =    2194.30 ms /   347 tokens (    6.32 ms per token,   158.14 tokens per second)
+[local-model] 2.55.739.884 I slot print_timing: id  0 | task 2878 |        eval time =    2553.66 ms /    81 tokens (   31.92 ms per token,    31.33 tokens per second)
+T39 billing critical True 4.77
+[local-model] 3.00.129.162 I slot print_timing: id  0 | task 2962 | prompt eval time =    2124.85 ms /   337 tokens (    6.31 ms per token,   158.60 tokens per second)
+[local-model] 3.00.129.172 I slot print_timing: id  0 | task 2962 |        eval time =    2217.94 ms /    71 tokens (   31.68 ms per token,    31.56 tokens per second)
+T40 feature_request low False 4.385

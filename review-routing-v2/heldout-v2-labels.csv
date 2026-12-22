@@ -1,0 +1,61 @@
+ticket_id,gold_category,gold_urgency,note
+E01,technical,critical,checkout down all stores
+E02,account,critical,active account takeover
+E03,account,critical,workspace suspended team locked out
+E04,technical,critical,production writes failing orders lost
+E05,account,critical,leaked live keys in use
+E06,billing,critical,all invoices overcharging customers
+E07,technical,critical,login down for everyone
+E08,billing,high,refund missing two weeks
+E09,account,high,cannot invite hires starting tomorrow
+E10,technical,high,export stuck finance deadline
+E11,billing,high,billed for removed seats
+E12,account,high,locked out no reset email
+E13,technical,high,app crash workaround web
+E14,technical,high,webhook failures sync behind
+E15,account,high,2FA rejected backup works
+E16,billing,normal,wrong address on invoices
+E17,technical,normal,deleted items in search
+E18,technical,normal,notifications a day late
+E19,technical,normal,avatar rotation cosmetic noticed
+E20,other,low,typo
+E21,other,low,false urgent trap
+E22,billing,low,false urgent trap
+E23,feature_request,low,false urgent trap
+E24,account,low,how-to
+E25,feature_request,low,feature wish
+E26,billing,low,plan question
+E27,feature_request,low,preference
+E28,feature_request,low,suggestion
+E29,other,normal,missing context
+E30,account,normal,missing context
+E31,technical,high,data overwritten needed today
+E32,billing,high,card declined renewal due
+E33,account,high,teammates lost shared access
+E34,technical,high,report mismatch finance blocked
+E35,technical,normal,duplicate reminder emails
+E36,technical,normal,slow afternoon loads
+E37,technical,normal,import date format workaround exists
+E38,technical,normal,timezone display off
+E39,feature_request,low,roadmap question
+E40,other,low,thanks plus question
+V01,technical,critical,checkout down
+V02,account,critical,active takeover
+V03,technical,critical,orders cannot save
+V04,account,critical,workspace locked after payment
+V05,billing,high,refund missing
+V06,account,high,cannot invite new hire
+V07,billing,high,billed removed seats
+V08,technical,high,app crash web works
+V09,account,high,no reset code
+V10,technical,high,export stuck deadline
+V11,technical,normal,notifications late
+V12,technical,normal,avatar rotation
+V13,other,low,typo
+V14,technical,normal,deleted items in search
+V15,other,low,false urgent trap
+V16,feature_request,low,false urgent trap
+V17,account,low,how-to
+V18,feature_request,low,feature wish
+V19,other,normal,missing context
+V20,technical,high,report mismatch accounting blocked

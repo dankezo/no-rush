@@ -1,0 +1,104 @@
+{
+  "basis": "Intentional omission in query only. Must fail.",
+  "query": "SELECT count(*) AS rows_total, count(DISTINCT Ticket) AS distinct_ids,\n count(*) FILTER (WHERE coalesce(trim(Ticket),'')='' OR coalesce(trim(Subject),'')='' OR coalesce(trim(\"Proposed action\"),'')='' OR coalesce(trim(\"Original message\"),'')='' OR coalesce(trim(\"Spark reason\"),'')='' OR coalesce(trim(Checkpoint),'')='' OR coalesce(Flag,'') NOT IN ('Yes','No') OR coalesce(Category,'') NOT IN ('account','billing','technical','feature_request','other') OR coalesce(Urgency,'') NOT IN ('low','normal','high','critical')) AS invalid_rows,\n count(*) FILTER (WHERE Flag='Yes') AS flagged, count(*) FILTER (WHERE Urgency='critical') AS critical, count(*) FILTER (WHERE Urgency='high') AS high, count(*) FILTER (WHERE Urgency='normal') AS normal, count(*) FILTER (WHERE Urgency='low') AS low FROM Triage WHERE Ticket <> 'T04'",
+  "sources": [
+    {
+      "table": "Triage",
+      "file": "support-triage.xlsx",
+      "sheet": "Triage",
+      "rows": 40
+    },
+    {
+      "table": "Summary",
+      "file": "support-triage.xlsx",
+      "sheet": "Summary",
+      "rows": 4
+    },
+    {
+      "table": "Methodology",
+      "file": "support-triage.xlsx",
+      "sheet": "Methodology",
+      "rows": 9
+    }
+  ],
+  "types": [
+    "BIGINT",
+    "BIGINT",
+    "BIGINT",
+    "BIGINT",
+    "BIGINT",
+    "BIGINT",
+    "BIGINT",
+    "BIGINT"
+  ],
+  "row_count": 1,
+  "columns": [
+    "rows_total",
+    "distinct_ids",
+    "invalid_rows",
+    "flagged",
+    "critical",
+    "high",
+    "normal",
+    "low"
+  ],
+  "notes": [
+    "Reuse these rows in Excel by putting SELECT * FROM negative-control in an excel SQL block."
+  ],
+  "sheets": [
+    {
+      "name": "结果",
+      "headers": [
+        "rows_total",
+        "distinct_ids",
+        "invalid_rows",
+        "flagged",
+        "critical",
+        "high",
+        "normal",
+        "low"
+      ],
+      "rows": [
+        [
+          39,
+          39,
+          0,
+          21,
+          9,
+          13,
+          5,
+          12
+        ]
+      ]
+    },
+    {
+      "name": "核对说明",
+      "headers": [
+        "类别",
+        "说明"
+      ],
+      "rows": [
+        [
+          "统计依据",
+          "Intentional omission in query only. Must fail."
+        ],
+        [
+          "查询",
+          "SELECT count(*) AS rows_total, count(DISTINCT Ticket) AS distinct_ids,\n count(*) FILTER (WHERE coalesce(trim(Ticket),'')='' OR coalesce(trim(Subject),'')='' OR coalesce(trim(\"Proposed action\"),'')='' OR coalesce(trim(\"Original message\"),'')='' OR coalesce(trim(\"Spark reason\"),'')='' OR coalesce(trim(Checkpoint),'')='' OR coalesce(Flag,'') NOT IN ('Yes','No') OR coalesce(Category,'') NOT IN ('account','billing','technical','feature_request','other') OR coalesce(Urgency,'') NOT IN ('low','normal','high','critical')) AS invalid_rows,\n count(*) FILTER (WHERE Flag='Yes') AS flagged, count(*) FILTER (WHERE Urgency='critical') AS critical, count(*) FILTER (WHERE Urgency='high') AS high, count(*) FILTER (WHERE Urgency='normal') AS normal, count(*) FILTER (WHERE Urgency='low') AS low FROM Triage WHERE Ticket <> 'T04'"
+        ],
+        [
+          "来源",
+          "{\"table\": \"Triage\", \"file\": \"support-triage.xlsx\", \"sheet\": \"Triage\", \"rows\": 40}"
+        ],
+        [
+          "来源",
+          "{\"table\": \"Summary\", \"file\": \"support-triage.xlsx\", \"sheet\": \"Summary\", \"rows\": 4}"
+        ],
+        [
+          "来源",
+          "{\"table\": \"Methodology\", \"file\": \"support-triage.xlsx\", \"sheet\": \"Methodology\", \"rows\": 9}"
+        ]
+      ]
+    }
+  ]
+}

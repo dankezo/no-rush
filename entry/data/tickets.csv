@@ -1,0 +1,41 @@
+ticket_id,subject,body,gold_category,gold_urgency,note
+T01,Production API returning 500 for all customers,Since 09:12 every API call returns 500. Our checkout is down and customers cannot pay.,technical,critical,clear outage
+T02,Charged twice for December invoice,Invoice INV-221 was charged twice on the same card. Please refund the duplicate.,billing,high,duplicate charge
+T03,How do I export my data?,I want a CSV export of last month orders. Where is the export button?,account,low,how-to
+T04,URGENT!!! Password reset link,"I need a password reset link when you get a chance, no rush, I am on holiday until Monday.",account,low,false urgent
+T05,App crashes on login after update,Version 4.2 crashes immediately after login on Android 14. Reinstall did not help.,technical,high,crash
+T06,Feature request: dark mode,Dark mode would be nice for night shifts. Not blocking anything.,feature_request,low,feature
+T07,"Cannot access admin panel, team locked out",Our only admin left the company and nobody can access billing settings. We are locked out.,account,high,lockout
+T08,Invoice address wrong,The company address on our invoice is outdated. Please update it for next month.,billing,normal,invoice fix
+T09,Data sync delayed 6 hours,Sync has not run for 6 hours. Reports are stale but the store still sells.,technical,high,degraded
+T10,Question about pricing tiers,What is the difference between Pro and Team plans?,billing,low,pricing question
+T11,Security: former employee still has access,A former employee who left last week can still log in. Please revoke access today.,account,critical,security access
+T12,Typo on settings page,The word 'Notifcations' is misspelled in settings.,technical,low,cosmetic
+T13,Payment failed but card is valid,Checkout says payment failed three times. Bank says card is fine. Orders are being lost.,billing,critical,revenue blocked
+T14,Add export to PDF,"Please add PDF export for reports, CSV is not enough for our auditors.",feature_request,normal,feature
+T15,(no subject),it does not work,technical,normal,missing context
+T16,URGENT: meeting room booking,URGENT please book the big meeting room for next Friday team lunch.,other,low,false urgent
+T17,Two-factor codes never arrive,"SMS codes never arrive, I cannot log in since yesterday. Email login also blocked.",account,high,login blocked
+T18,Refund for cancelled plan,We cancelled on Dec 1 but were charged on Dec 15. Please refund.,billing,high,refund
+T19,Slow dashboard,Dashboard takes 40 seconds to load since Monday. Usable but painful.,technical,normal,performance
+T20,Integrate with Slack,Slack notifications for new orders would help our team a lot.,feature_request,normal,feature
+T21,All product images disappeared,Every product image shows broken icon since the deploy an hour ago. Store looks empty.,technical,critical,visible breakage
+T22,Change email on account,"Please change account email from old to new, I still have access to both.",account,normal,email change
+T23,Tax invoice for November,Could you send the VAT invoice for November for our accountant?,billing,normal,invoice request
+T24,App in Vietnamese?,Is there a Vietnamese language option? Our staff prefers Vietnamese.,feature_request,low,localization
+T25,Order status stuck,"One order has been 'processing' for 3 days, customer is asking. Others are fine.",technical,normal,single order
+T26,CRITICAL: font looks different,"CRITICAL the dashboard font changed slightly after update, I liked the old one.",technical,low,false critical
+T27,Account suspended without notice,"Our account was suspended this morning, no email received. Business cannot operate.",account,critical,suspension
+T28,Discount code not applying,Promo code WELCOME10 says invalid at checkout for new customers.,billing,high,promo broken
+T29,Bulk import failing at row 500,CSV import fails at row 500 with no error message. Smaller files work.,technical,high,import bug
+T30,How many seats do we have?,How many seats are included in our current plan?,account,low,plan question
+T31,Webhook deliveries failing,Webhooks to our server started failing with timeouts since 08:00. Orders not syncing to ERP.,technical,critical,integration down
+T32,Price increase complaint,The new pricing is too high for a small shop like ours. Any loyalty discount?,billing,normal,pricing
+T33,Add barcode scanning,Barcode scanning in the mobile app would speed up stock checks.,feature_request,normal,feature
+T34,Login page blank on Safari,"Login page is blank on Safari 17, works on Chrome. Half our staff uses Safari.",technical,high,browser bug
+T35,Missing fields,,other,normal,empty ticket
+T36,Delete my account and data,Please delete my account and all personal data under GDPR.,account,high,privacy deletion
+T37,Double-counted revenue in report,"Revenue report counts refunded orders twice, numbers do not match bank.",technical,high,data correctness
+T38,Training session request,Can we book a training session for new staff next month?,other,low,training
+T39,Payment gateway down for one bank,"Customers paying with Bank X all fail, other banks work. About 30% of orders affected.",billing,critical,partial outage revenue
+T40,Suggestion: keyboard shortcuts,Keyboard shortcuts for approving orders would save clicks.,feature_request,low,feature

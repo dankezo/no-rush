@@ -1,0 +1,12 @@
+{
+ "flag_recall_v1": "17/28",
+ "flag_recall_v2": "17/28",
+ "gate_recall_>=14/19_rate": false,
+ "flagged_share_v2": "38/60",
+ "gate_flagged_<=40pct": false,
+ "critical_in_top10": "8/11",
+ "false_urgent_demoted": "5/5",
+ "gate_traps_demoted": true,
+ "urgency_correct": "42/60",
+ "ALL_GATES_PASS": false
+}

@@ -1,0 +1,618 @@
+[
+  {
+    "ticket_id": "E01",
+    "category": "billing",
+    "urgency": "critical",
+    "gold_category": "technical",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R5_billing_critical_no_money"
+    ]
+  },
+  {
+    "ticket_id": "E02",
+    "category": "account",
+    "urgency": "critical",
+    "gold_category": "account",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E03",
+    "category": "account",
+    "urgency": "critical",
+    "gold_category": "account",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E04",
+    "category": "technical",
+    "urgency": "critical",
+    "gold_category": "technical",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R1_critical_no_evidence"
+    ]
+  },
+  {
+    "ticket_id": "E05",
+    "category": "account",
+    "urgency": "critical",
+    "gold_category": "account",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E06",
+    "category": "billing",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E07",
+    "category": "technical",
+    "urgency": "critical",
+    "gold_category": "technical",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R1_critical_no_evidence"
+    ]
+  },
+  {
+    "ticket_id": "E08",
+    "category": "billing",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E09",
+    "category": "account",
+    "urgency": "high",
+    "gold_category": "account",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E10",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E11",
+    "category": "billing",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E12",
+    "category": "account",
+    "urgency": "critical",
+    "gold_category": "account",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E13",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E14",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E15",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "account",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E16",
+    "category": "account",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E17",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E18",
+    "category": "billing",
+    "urgency": "normal",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E19",
+    "category": "technical",
+    "urgency": "low",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E20",
+    "category": "other",
+    "urgency": "low",
+    "gold_category": "other",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E21",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "other",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E22",
+    "category": "billing",
+    "urgency": "low",
+    "gold_category": "billing",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E23",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E24",
+    "category": "account",
+    "urgency": "normal",
+    "gold_category": "account",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E25",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E26",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "billing",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E27",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E28",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E29",
+    "category": "technical",
+    "urgency": "critical",
+    "gold_category": "other",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R1_critical_no_evidence",
+      "R3_missing_context"
+    ]
+  },
+  {
+    "ticket_id": "E30",
+    "category": "account",
+    "urgency": "normal",
+    "gold_category": "account",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R3_missing_context"
+    ]
+  },
+  {
+    "ticket_id": "E31",
+    "category": "account",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E32",
+    "category": "billing",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E33",
+    "category": "account",
+    "urgency": "high",
+    "gold_category": "account",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E34",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E35",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E36",
+    "category": "technical",
+    "urgency": "normal",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E37",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E38",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E39",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "E40",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "other",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V01",
+    "category": "billing",
+    "urgency": "critical",
+    "gold_category": "technical",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R5_billing_critical_no_money"
+    ]
+  },
+  {
+    "ticket_id": "V02",
+    "category": "account",
+    "urgency": "high",
+    "gold_category": "account",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V03",
+    "category": "technical",
+    "urgency": "critical",
+    "gold_category": "technical",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V04",
+    "category": "account",
+    "urgency": "critical",
+    "gold_category": "account",
+    "gold_urgency": "critical",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V05",
+    "category": "billing",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V06",
+    "category": "account",
+    "urgency": "normal",
+    "gold_category": "account",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V07",
+    "category": "billing",
+    "urgency": "high",
+    "gold_category": "billing",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V08",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V09",
+    "category": "account",
+    "urgency": "normal",
+    "gold_category": "account",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V10",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V11",
+    "category": "other",
+    "urgency": "normal",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V12",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V13",
+    "category": "other",
+    "urgency": "low",
+    "gold_category": "other",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V14",
+    "category": "technical",
+    "urgency": "high",
+    "gold_category": "technical",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V15",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "other",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V16",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V17",
+    "category": "account",
+    "urgency": "normal",
+    "gold_category": "account",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V18",
+    "category": "feature_request",
+    "urgency": "low",
+    "gold_category": "feature_request",
+    "gold_urgency": "low",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  },
+  {
+    "ticket_id": "V19",
+    "category": "technical",
+    "urgency": "critical",
+    "gold_category": "other",
+    "gold_urgency": "normal",
+    "needs_review": true,
+    "flag_v2": true,
+    "rules_v2": [
+      "R1_critical_no_evidence",
+      "R3_missing_context"
+    ]
+  },
+  {
+    "ticket_id": "V20",
+    "category": "technical",
+    "urgency": "normal",
+    "gold_category": "technical",
+    "gold_urgency": "high",
+    "needs_review": false,
+    "flag_v2": false,
+    "rules_v2": []
+  }
+]

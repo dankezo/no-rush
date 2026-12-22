@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>No Rush • Recovery drill</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#14373a;font:17px/1.5 "Segoe UI",sans-serif}
+main{max-width:970px;margin:auto;padding:36px 24px}a{color:#146c63;text-underline-offset:4px}nav{display:flex;justify-content:space-between}nav b,small{font:600 13px/1.5 Consolas,monospace;letter-spacing:1px}
+h1{font:normal clamp(35px,5vw,58px)/1.1 Georgia,serif;letter-spacing:-1px;margin:35px 0 14px}p{max-width:790px}
+input{position:absolute;opacity:0}label{display:inline-block;margin:14px 4px 10px 0;border:1px solid #b4c7bc;padding:11px 18px;border-radius:8px;cursor:pointer;font-weight:600}input:focus-visible+label{outline:3px solid #ae4f26}input:checked+label{background:#123d40;color:white}
+section{display:none}#a:checked~.a,#b:checked~.b,#c:checked~.c{display:block}
+article{background:white;border:1px solid #d3dcd5;border-radius:14px;margin:10px 0 18px;overflow:hidden}
+header{background:#e6ede6;display:flex;gap:26px;flex-wrap:wrap;padding:18px 20px;font-weight:600}
+table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:15px 20px;border-bottom:1px solid #e2e6df}th{font-size:14px;color:#4b6967}.bad{background:#fce6dd;color:#972e15;font-weight:700}.ok{color:#096456;font-weight:700}
+aside{padding:18px 20px}aside b{margin-right:13px}footer{font-size:15px;color:#4c6563}code{color:#183635}div{overflow:auto}
+@media(max-width:670px){main{padding:22px 14px}label,th,td{padding:9px 7px;font-size:14px}header{gap:6px 14px;font-size:14px}nav{font-size:14px}}
+</style><main><nav><b>NO RUSH / 02</b><a href="desk.html">Return to the queue ↗</a></nav>
+<h1>Forty tickets. Two wrong priorities.</h1>
+<p>A payment outage trades places with a password reset. The row count and every urgency total still look right. Compare the saved workbook values against the original Spark responses.</p>
+<input type="radio" name="stage" id="a"><label for="a">1 &nbsp; Original</label>
+<input type="radio" name="stage" id="b" checked><label for="b">2 &nbsp; Swap</label>
+<input type="radio" name="stage" id="c"><label for="c">3 &nbsp; Rebuild</label>
+<section class="a"><article>
+<header><span>SQL &nbsp; ✓ 40 unique IDs</span><span>0 invalid rows</span><span>9 · 13 · 5 · 13 &nbsp; <small>CRITICAL → LOW</small></span></header>
+<div><table><thead><tr><th>Cell</th><th>Ticket</th><th>Spark</th><th>Excel</th></tr></thead><tbody><tr><td>B2</td><td><strong>T01</strong> &nbsp; Production API returning 500 for all customers</td><td>critical</td><td class="ok">critical</td></tr><tr><td>B30</td><td><strong>T04</strong> &nbsp; URGENT!!! Password reset link</td><td>low</td><td class="ok">low</td></tr></tbody></table></div>
+<aside><b style="color:#096456">PASS</b>Both priorities match the original queue. Compare the two cells after the swap.</aside></article></section>
+<section class="b"><article>
+<header><span>SQL &nbsp; ✓ 40 unique IDs</span><span>0 invalid rows</span><span>9 · 13 · 5 · 13 &nbsp; <small>CRITICAL → LOW</small></span></header>
+<div><table><thead><tr><th>Cell</th><th>Ticket</th><th>Spark</th><th>Excel</th></tr></thead><tbody><tr><td>B2</td><td><strong>T01</strong> &nbsp; Production API returning 500 for all customers</td><td>critical</td><td class="bad">low</td></tr><tr><td>B30</td><td><strong>T04</strong> &nbsp; URGENT!!! Password reset link</td><td>low</td><td class="bad">critical</td></tr></tbody></table></div>
+<aside><b style="color:#952e15">REJECT</b>The outage now reads low and the password reset reads critical. The cell check blocks this copy.</aside></article></section>
+<section class="c"><article>
+<header><span>SQL &nbsp; ✓ 40 unique IDs</span><span>0 invalid rows</span><span>9 · 13 · 5 · 13 &nbsp; <small>CRITICAL → LOW</small></span></header>
+<div><table><thead><tr><th>Cell</th><th>Ticket</th><th>Spark</th><th>Excel</th></tr></thead><tbody><tr><td>B2</td><td><strong>T01</strong> &nbsp; Production API returning 500 for all customers</td><td>critical</td><td class="ok">critical</td></tr><tr><td>B30</td><td><strong>T04</strong> &nbsp; URGENT!!! Password reset link</td><td>low</td><td class="ok">low</td></tr></tbody></table></div>
+<aside><b style="color:#096456">PASS</b>Harness rebuilt all 360 triage cells from saved predictions. No new model calls.</aside></article></section>
+<footer><strong>Recorded drill</strong> · These views use archived files. Switching views never runs a model or edits Excel. The rebuilt file matches the original values on all three sheets. The test checks faithful delivery. It cannot tell if Spark chose the correct urgency.</footer>
+<p><a href="proof/recovery/recovery.json">Test record</a> &nbsp; / &nbsp; <a href="proof/recovery/swap-delivery-check.json">SQL after swap</a> &nbsp; / &nbsp; <a href="proof/recovery/support-triage.xlsx">Rebuilt Excel</a></p></main></html>

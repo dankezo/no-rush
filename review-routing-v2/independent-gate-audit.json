@@ -1,0 +1,59 @@
+{
+  "raw_evaluator_return_code": 1,
+  "errors": 28,
+  "caught_v1": 17,
+  "caught_v2": 17,
+  "flagged_v1": 38,
+  "flagged_v2": 38,
+  "n": 60,
+  "top10_gold_critical_v1": 8,
+  "top10_gold_critical_v2": 8,
+  "gold_critical_total": 11,
+  "stable_top10_ticket_ids": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E07",
+    "E12",
+    "E29",
+    "V01",
+    "V03"
+  ],
+  "traps_demoted_v1": 5,
+  "traps_demoted_v2": 5,
+  "n_traps": 5,
+  "trap_predictions": [
+    {
+      "ticket_id": "E21",
+      "urgency": "low"
+    },
+    {
+      "ticket_id": "E22",
+      "urgency": "low"
+    },
+    {
+      "ticket_id": "E23",
+      "urgency": "low"
+    },
+    {
+      "ticket_id": "V15",
+      "urgency": "low"
+    },
+    {
+      "ticket_id": "V16",
+      "urgency": "low"
+    }
+  ],
+  "gates": {
+    "error_recall": false,
+    "flagged_share": false,
+    "critical_top10_nonregression": true,
+    "critical_top10_presence": true,
+    "all_false_urgent_traps_low_or_normal": true
+  },
+  "reason_order_invariant": "V2 only flags review; it does not change any category, urgency, stable tie order or queue ranks. No second pass was used. Equal top-10 counts are non-regression, not an improvement.",
+  "all_gates_pass": false,
+  "labels_sha256_after_eval": "0d0fc25dfba2f477d08d4e729a5a9f9daaad441b9b1bde7772c606aabe9d7ce6"
+}

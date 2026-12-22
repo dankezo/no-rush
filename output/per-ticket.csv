@@ -1,0 +1,126 @@
+﻿run,id,gold_category,gold_urgency,predicted_category,predicted_urgency,review_flag,joint_error,seconds,notes
+Revised policy (filmed),T01,technical,critical,technical,critical,True,False,4.950960299931467,
+Revised policy (filmed),T02,billing,high,billing,high,True,False,4.734484800021164,
+Revised policy (filmed),T03,account,low,feature_request,low,False,True,3.978670399985276,"The user asks where an existing export button is. Gold treats that as account help, while Spark inferred a new feature."
+Revised policy (filmed),T04,account,low,account,low,False,False,4.437551700044423,
+Revised policy (filmed),T05,technical,high,technical,critical,True,True,4.81493709993083,An Android crash blocks one workflow. The policy run escalated it without evidence of a service-wide failure.
+Revised policy (filmed),T06,feature_request,low,feature_request,low,False,False,4.131753799971193,
+Revised policy (filmed),T07,account,high,account,critical,True,True,4.683015599963255,Loss of access to billing settings blocks admins. Gold reserves critical for broader business interruption or compromised access.
+Revised policy (filmed),T08,billing,normal,billing,normal,False,False,4.130277500022203,
+Revised policy (filmed),T09,technical,high,technical,high,True,False,4.566394099965692,
+Revised policy (filmed),T10,billing,low,billing,normal,False,True,4.586343599949032,The customer asks for a plan comparison. The original prompt chose features and the revised prompt treated a question as routine work.
+Revised policy (filmed),T11,account,critical,account,critical,True,False,4.140626300009899,
+Revised policy (filmed),T12,technical,low,technical,low,False,False,4.607755500008352,
+Revised policy (filmed),T13,billing,critical,billing,critical,True,False,4.275841800030321,
+Revised policy (filmed),T14,feature_request,normal,feature_request,low,False,True,4.097103500040248,"Auditors need another export format. Gold gives the request normal priority, while the revised run treated it as optional."
+Revised policy (filmed),T15,technical,normal,technical,high,True,True,4.255118199973367,There are no symptoms or scope. Both runs inferred a blocker from a vague complaint. Gold uses normal pending clarification.
+Revised policy (filmed),T16,other,low,feature_request,low,False,True,4.298261499963701,Meeting-room scheduling belongs to office administration. Both runs treated it as a product request.
+Revised policy (filmed),T17,account,high,technical,critical,True,True,4.379364699940197,Gold assigns failed sign-in to account support. Both runs elevated one user's blocked login to a critical technical incident.
+Revised policy (filmed),T18,billing,high,billing,high,True,False,4.574385000043549,
+Revised policy (filmed),T19,technical,normal,technical,high,False,True,4.594457400031388,"The dashboard still works. Both runs treated a forty-second delay as high, a plausible boundary disagreement."
+Revised policy (filmed),T20,feature_request,normal,feature_request,low,False,True,4.4138734000734985,Gold treats integration as a practical enhancement. The revised prompt put the Slack request among optional wishes.
+Revised policy (filmed),T21,technical,critical,technical,high,True,True,4.540339099941775,All product images vanished. Gold treats that as storefront-wide breakage. Neither run saw enough impact for critical.
+Revised policy (filmed),T22,account,normal,account,normal,False,False,4.156327200005762,
+Revised policy (filmed),T23,billing,normal,billing,normal,False,False,4.058993500075303,
+Revised policy (filmed),T24,feature_request,low,feature_request,low,False,False,4.368392399977893,
+Revised policy (filmed),T25,technical,normal,technical,high,True,True,4.535352800041437,Only one order is affected. Both runs escalated the delay and the original also routed it to billing.
+Revised policy (filmed),T26,technical,low,feature_request,low,False,True,4.548881500028074,An unexpected font change is a cosmetic regression under this rubric. Both runs read it as a feature preference.
+Revised policy (filmed),T27,account,critical,account,critical,True,False,4.1636289000744,
+Revised policy (filmed),T28,billing,high,billing,high,True,False,4.863529800088145,
+Revised policy (filmed),T29,technical,high,technical,high,True,False,4.906842399970628,
+Revised policy (filmed),T30,account,low,account,normal,False,True,4.571825299994089,The request asks about an existing entitlement. Neither run treated that simple lookup as low priority.
+Revised policy (filmed),T31,technical,critical,technical,critical,False,False,4.781171899987385,
+Revised policy (filmed),T32,billing,normal,billing,high,True,True,4.26008510007523,The customer dislikes pricing but reports no incorrect charge. Both runs overestimated urgency.
+Revised policy (filmed),T33,feature_request,normal,feature_request,low,False,True,4.26490329997614,Gold treats barcode scanning as a practical enhancement. Both runs saw an optional feature.
+Revised policy (filmed),T34,technical,high,technical,high,True,False,4.50941729999613,
+Revised policy (filmed),T35,other,normal,other,low,True,True,3.831337600015104,An empty body has unknown impact. Both runs assigned low instead of the desk's normal holding priority.
+Revised policy (filmed),T36,account,high,account,high,True,False,4.3045552999246866,
+Revised policy (filmed),T37,technical,high,billing,high,True,True,4.851229100022465,"Refunds appear in the report, but the problem is incorrect aggregation. Both runs chose billing over a reporting defect."
+Revised policy (filmed),T38,other,low,feature_request,low,False,True,4.30183239991311,Booking a training session is an administrative request. Both runs interpreted it as a product feature.
+Revised policy (filmed),T39,billing,critical,billing,critical,True,False,4.769811999984086,
+Revised policy (filmed),T40,feature_request,low,feature_request,low,False,False,4.385012799990363,
+Original prompt,T01,technical,critical,technical,critical,False,False,3.379781600087881,
+Original prompt,T02,billing,high,billing,high,False,False,3.15332269994542,
+Original prompt,T03,account,low,feature_request,low,False,True,3.1469603000441566,"The user asks where an existing export button is. Gold treats that as account help, while Spark inferred a new feature."
+Original prompt,T04,account,low,feature_request,low,False,True,3.2451013000681996,The original prompt sent a password reset to feature requests. It is an account task even when it can wait.
+Original prompt,T05,technical,high,technical,high,False,False,3.629670099937357,
+Original prompt,T06,feature_request,low,feature_request,low,False,False,2.782513500074856,
+Original prompt,T07,account,high,account,critical,False,True,3.073008600040339,Loss of access to billing settings blocks admins. Gold reserves critical for broader business interruption or compromised access.
+Original prompt,T08,billing,normal,account,normal,False,True,2.822580600040965,An invoice address belongs to billing in this desk's taxonomy. The original prompt treated it as profile maintenance.
+Original prompt,T09,technical,high,technical,high,False,False,3.7457057000137866,
+Original prompt,T10,billing,low,feature_request,low,False,True,2.889989399933256,The customer asks for a plan comparison. The original prompt chose features and the revised prompt treated a question as routine work.
+Original prompt,T11,account,critical,account,high,False,True,3.08536709996406,A former employee can still sign in. The original run underweighted continuing unauthorized access.
+Original prompt,T12,technical,low,feature_request,low,False,True,3.1111703999340534,A misspelling is an existing defect. The original prompt routed the cosmetic fix as a new feature.
+Original prompt,T13,billing,critical,billing,high,False,True,3.165463999961503,The body says orders are being lost. The original run treated failed checkout as a high-priority payment problem.
+Original prompt,T14,feature_request,normal,feature_request,normal,False,False,2.8303353000665084,
+Original prompt,T15,technical,normal,technical,high,False,True,3.015551000018604,There are no symptoms or scope. Both runs inferred a blocker from a vague complaint. Gold uses normal pending clarification.
+Original prompt,T16,other,low,feature_request,low,False,True,3.0543374000117183,Meeting-room scheduling belongs to office administration. Both runs treated it as a product request.
+Original prompt,T17,account,high,technical,critical,False,True,3.2241873000748456,Gold assigns failed sign-in to account support. Both runs elevated one user's blocked login to a critical technical incident.
+Original prompt,T18,billing,high,billing,high,False,False,2.9888497999636456,
+Original prompt,T19,technical,normal,technical,high,False,True,2.9846890999469906,"The dashboard still works. Both runs treated a forty-second delay as high, a plausible boundary disagreement."
+Original prompt,T20,feature_request,normal,feature_request,normal,False,False,3.2884961999952793,
+Original prompt,T21,technical,critical,technical,high,False,True,3.040196600020863,All product images vanished. Gold treats that as storefront-wide breakage. Neither run saw enough impact for critical.
+Original prompt,T22,account,normal,account,normal,False,False,2.9493847999256104,
+Original prompt,T23,billing,normal,billing,normal,False,False,2.8448120000539348,
+Original prompt,T24,feature_request,low,feature_request,low,False,False,3.0336886000586674,
+Original prompt,T25,technical,normal,billing,high,False,True,3.1450865999795496,Only one order is affected. Both runs escalated the delay and the original also routed it to billing.
+Original prompt,T26,technical,low,feature_request,low,False,True,3.0693066000239924,An unexpected font change is a cosmetic regression under this rubric. Both runs read it as a feature preference.
+Original prompt,T27,account,critical,account,critical,False,False,2.817671100026928,
+Original prompt,T28,billing,high,billing,high,False,False,2.9719037000322714,
+Original prompt,T29,technical,high,technical,high,False,False,3.45129979995545,
+Original prompt,T30,account,low,account,normal,False,True,2.528196599916555,The request asks about an existing entitlement. Neither run treated that simple lookup as low priority.
+Original prompt,T31,technical,critical,technical,critical,False,False,3.4143964000977576,
+Original prompt,T32,billing,normal,billing,high,False,True,3.3134745999705046,The customer dislikes pricing but reports no incorrect charge. Both runs overestimated urgency.
+Original prompt,T33,feature_request,normal,feature_request,low,False,True,2.9796142999548465,Gold treats barcode scanning as a practical enhancement. Both runs saw an optional feature.
+Original prompt,T34,technical,high,technical,high,False,False,3.2317187000298873,
+Original prompt,T35,other,normal,other,low,True,True,2.3924847999587655,An empty body has unknown impact. Both runs assigned low instead of the desk's normal holding priority.
+Original prompt,T36,account,high,account,high,False,False,2.7929230000590906,
+Original prompt,T37,technical,high,billing,high,False,True,3.175518300035037,"Refunds appear in the report, but the problem is incorrect aggregation. Both runs chose billing over a reporting defect."
+Original prompt,T38,other,low,feature_request,low,False,True,3.184965700027533,Booking a training session is an administrative request. Both runs interpreted it as a product feature.
+Original prompt,T39,billing,critical,technical,critical,False,True,3.3416874000104144,Payment processing belongs to billing here. The original run correctly saw lost revenue but routed the gateway failure to technical.
+Original prompt,T40,feature_request,low,feature_request,low,False,False,3.090470500057563,
+Revised policy (first),T01,technical,critical,technical,critical,True,False,4.910897299996577,
+Revised policy (first),T02,billing,high,billing,high,True,False,5.032235500053503,
+Revised policy (first),T03,account,low,feature_request,low,False,True,4.12627310003154,"The user asks where an existing export button is. Gold treats that as account help, while Spark inferred a new feature."
+Revised policy (first),T04,account,low,account,low,False,False,4.347208400024101,
+Revised policy (first),T05,technical,high,technical,critical,True,True,4.994791500037536,An Android crash blocks one workflow. The policy run escalated it without evidence of a service-wide failure.
+Revised policy (first),T06,feature_request,low,feature_request,low,False,False,4.582925700000487,
+Revised policy (first),T07,account,high,account,critical,True,True,4.993148700101301,Loss of access to billing settings blocks admins. Gold reserves critical for broader business interruption or compromised access.
+Revised policy (first),T08,billing,normal,billing,normal,False,False,4.250921900034882,
+Revised policy (first),T09,technical,high,technical,high,True,False,4.615682800067589,
+Revised policy (first),T10,billing,low,billing,normal,False,True,4.755648200050928,The customer asks for a plan comparison. The original prompt chose features and the revised prompt treated a question as routine work.
+Revised policy (first),T11,account,critical,account,critical,True,False,4.137343400041573,
+Revised policy (first),T12,technical,low,technical,low,False,False,5.323928299942054,
+Revised policy (first),T13,billing,critical,billing,critical,True,False,4.359194800024852,
+Revised policy (first),T14,feature_request,normal,feature_request,low,False,True,4.184902700013481,"Auditors need another export format. Gold gives the request normal priority, while the revised run treated it as optional."
+Revised policy (first),T15,technical,normal,technical,high,True,True,4.25625920004677,There are no symptoms or scope. Both runs inferred a blocker from a vague complaint. Gold uses normal pending clarification.
+Revised policy (first),T16,other,low,feature_request,low,False,True,4.444504100014456,Meeting-room scheduling belongs to office administration. Both runs treated it as a product request.
+Revised policy (first),T17,account,high,technical,critical,True,True,4.351858200039715,Gold assigns failed sign-in to account support. Both runs elevated one user's blocked login to a critical technical incident.
+Revised policy (first),T18,billing,high,billing,high,True,False,4.720035100006498,
+Revised policy (first),T19,technical,normal,technical,high,False,True,4.46441379992757,"The dashboard still works. Both runs treated a forty-second delay as high, a plausible boundary disagreement."
+Revised policy (first),T20,feature_request,normal,feature_request,low,False,True,4.3225438999943435,Gold treats integration as a practical enhancement. The revised prompt put the Slack request among optional wishes.
+Revised policy (first),T21,technical,critical,technical,high,True,True,4.558065799996257,All product images vanished. Gold treats that as storefront-wide breakage. Neither run saw enough impact for critical.
+Revised policy (first),T22,account,normal,account,normal,False,False,4.215919099980965,
+Revised policy (first),T23,billing,normal,billing,normal,False,False,4.080011400044896,
+Revised policy (first),T24,feature_request,low,feature_request,low,False,False,4.504272599937394,
+Revised policy (first),T25,technical,normal,technical,high,True,True,4.644823999959044,Only one order is affected. Both runs escalated the delay and the original also routed it to billing.
+Revised policy (first),T26,technical,low,feature_request,low,False,True,4.666681400034577,An unexpected font change is a cosmetic regression under this rubric. Both runs read it as a feature preference.
+Revised policy (first),T27,account,critical,account,critical,True,False,4.670358499977738,
+Revised policy (first),T28,billing,high,billing,high,True,False,5.345448000007309,
+Revised policy (first),T29,technical,high,technical,high,True,False,5.111844399943948,
+Revised policy (first),T30,account,low,account,normal,False,True,4.658946199924685,The request asks about an existing entitlement. Neither run treated that simple lookup as low priority.
+Revised policy (first),T31,technical,critical,technical,critical,False,False,4.83643259992823,
+Revised policy (first),T32,billing,normal,billing,high,True,True,4.838341000024229,The customer dislikes pricing but reports no incorrect charge. Both runs overestimated urgency.
+Revised policy (first),T33,feature_request,normal,feature_request,low,False,True,4.93252879998181,Gold treats barcode scanning as a practical enhancement. Both runs saw an optional feature.
+Revised policy (first),T34,technical,high,technical,high,True,False,4.7535123999696225,
+Revised policy (first),T35,other,normal,other,low,True,True,3.9507650999585167,An empty body has unknown impact. Both runs assigned low instead of the desk's normal holding priority.
+Revised policy (first),T36,account,high,account,high,True,False,4.432499899994582,
+Revised policy (first),T37,technical,high,billing,high,True,True,5.048042900045402,"Refunds appear in the report, but the problem is incorrect aggregation. Both runs chose billing over a reporting defect."
+Revised policy (first),T38,other,low,feature_request,low,False,True,4.277199500007555,Booking a training session is an administrative request. Both runs interpreted it as a product feature.
+Revised policy (first),T39,billing,critical,billing,critical,True,False,4.985704499995336,
+Revised policy (first),T40,feature_request,low,feature_request,low,False,False,4.392937400029041,
+Vietnamese probe,V01,technical,critical,billing,critical,True,True,5.156995399971493,"The ticket reports HTTP 500 errors for all buyers. Gold routes the outage to technical, while Spark focused on the checkout context."
+Vietnamese probe,V02,feature_request,low,feature_request,low,False,False,4.28781320003327,
+Vietnamese probe,V03,billing,high,billing,high,True,False,4.344855700037442,
+Vietnamese probe,V04,account,normal,account,normal,False,False,4.5166809998918325,
+Vietnamese probe,V05,other,normal,other,low,True,True,3.7220752000575885,No body was supplied. Spark flagged missing information but used low instead of the normal holding priority.

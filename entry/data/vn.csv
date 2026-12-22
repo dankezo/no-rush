@@ -1,0 +1,6 @@
+ticket_id,subject,body,gold_category,gold_urgency,note
+V01,Không ai đặt hàng được,Từ 8 giờ mọi khách đều gặp lỗi 500 khi đặt hàng. Cửa hàng ngừng bán hoàn toàn.,technical,critical,all checkout blocked
+V02,GẤP!!! đổi màu biểu tượng,Không vội đâu. Tôi chỉ muốn đề xuất thêm màu tím cho biểu tượng.,feature_request,low,cosmetic wish
+V03,Bị trừ tiền hai lần,Tài khoản của tôi bị trừ hai lần cho cùng một hóa đơn. Nhờ kiểm tra và hoàn tiền.,billing,high,duplicate charge
+V04,Cập nhật số điện thoại,Tôi muốn thay số điện thoại trong hồ sơ. Tôi vẫn đăng nhập được.,account,normal,profile maintenance
+V05,Không được rồi,,other,normal,no diagnostic context

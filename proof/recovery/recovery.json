@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "support-triage.xlsx": "c802505812ed0732d0e3ca1b3495152c5e4c3bd542d43ea1a507008fd76c994d",
+    "queue.csv": "5d782af424ed22a2b6c8efe15fcb430d98e47070a3b3fdca5b18b27974d0a233",
+    "classifications.json": "86a87257cb167a6c719784b35b67a2e25f24a7e3ecd06603ae561f71e67f034f",
+    "verified.json": "f798c330f5f96c8a8e3c1c2d350b1f8d44b5540615295cac2ebc96362421ab5e"
+  },
+  "rejected": {
+    "truncated": [
+      "BadZipFile"
+    ],
+    "duplicate": [
+      "3:1"
+    ],
+    "swap": [
+      "2:2",
+      "30:2"
+    ]
+  },
+  "swapped": [
+    "T01",
+    "T04"
+  ],
+  "sql_counts_after_swap": [
+    40,
+    40,
+    0,
+    21,
+    9,
+    13,
+    5,
+    13
+  ],
+  "triage_cells": 360,
+  "all_sheet_values_matched": true,
+  "original_unchanged": true,
+  "recovered_sha256": "6e86630fadda5d1ad068825d8135f5773792519d4007305b00982919b4002475",
+  "new_inference_calls": 0
+}

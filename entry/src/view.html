@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>No rush • Support desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f3ed;color:#122f36;font:19px/1.45 "Segoe UI",sans-serif}main{max-width:1470px;margin:auto;padding:28px 56px}header,nav,.between,.line{display:flex;align-items:center;justify-content:space-between;gap:18px}header{padding-bottom:20px;border-bottom:1px solid #c5cfcc}b{font-weight:650}header b{font-size:24px}em{font-style:normal;color:#077860}small,.label{font:600 15px/1.5 Consolas,monospace;letter-spacing:1.3px;text-transform:uppercase;color:#49716b}button{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;padding:8px 14px}button.on{background:#153a40;color:white;border-radius:6px}h1{font-size:43px;letter-spacing:-1.5px;line-height:1.16;margin:10px 0 22px}h2{font-size:27px;line-height:1.25;margin:13px 0 16px}h3{margin:10px 0;font-size:22px}p{margin:12px 0}.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:24px}.panel{background:white;border:1px solid #d7dfda;border-radius:14px;padding:25px 30px}.dark{background:#102f38;color:white}.dark small,.dark em{color:#89e6c0}.tag{padding:4px 10px;border-radius:5px;background:#d3f4e6;color:#17684f;font-weight:600}.warn{color:#a55116;background:#fff0d9}.dim{color:#55716e;font-size:17px}.tickets{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:13px 0}.tickets button{border:1px solid #d3deda;font:600 16px Consolas;padding:7px 0;border-radius:5px}.complete{background:#c9ebdf}.tickets .sel{background:#f8c575;border-color:#e4a343;color:#142f39}.ticker{margin:20px 0 16px;font-size:17px}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:18px 0;font:19px/1.55 Consolas,monospace;color:#e1f5f1}.track{height:6px;background:#d5dfda;border-radius:5px;overflow:hidden;margin-bottom:24px}.bar{height:100%;background:#058264;transition:width .45s}.line{padding:14px 0;border-bottom:1px solid #dbe4e0}.dark .line{border-color:#3e5b62}strong{font-size:34px;letter-spacing:-.8px}.stamp{font:16px Consolas;color:#6e827e}footer{padding:15px 0;color:#536b6a;font-size:16px}a{color:inherit}#content{min-height:570px}.hero{margin-top:24px}.muted{color:#9fbabe}button:hover{outline:2px solid #24947d}
+@media(max-width:980px){.grid{grid-template-columns:1fr}main{padding:16px}header{flex-wrap:wrap}.tickets{grid-template-columns:repeat(5,1fr)}h1{font-size:32px}nav{gap:2px}pre{font-size:16px}}
+</style>
+<main><header><b><em>◩</em> &nbsp; No rush &nbsp; <small> / &nbsp; Support desk</small></b><nav><button onclick="go(0)">Ticket trace</button><button onclick="go(1)">Harness</button><button onclick="go(2)">Evaluation</button></nav><span class="stamp" id="stamp"></span></header>
+<div id="content"></div><footer id="foot"></footer></main>
+<script>
+let D=null,tab=0,pick=3
+const e=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const fmt=n=>n==null?'—':n.toFixed(2)+' s',line=(a,b)=>'<div class="line"><span>'+a+'</span><b>'+b+'</b></div>'
+function go(t){tab=t;draw()}
+function choose(i){pick=i;go(0)}
+function push(x){D=x;draw()}
+function draw(){
+ if(!D)return
+ const {tickets,rt,rows,log,m,base,v,gate,neg}=D,n=rows.length,r=rows[pick],q=tickets[pick],a=r?.attempts.at(-1)
+ document.querySelectorAll('nav button').forEach((b,i)=>b.className=i===tab?'on':'')
+ document.getElementById('stamp').textContent=(D.live?'RUN MONITOR':'SAVED RUN')+'  /  '+n+' of '+tickets.length
+ const hero=(k,t)=>'<div class="hero"><small>'+k+'</small><h1>'+t+'</h1></div>'
+ let s=''
+ if(tab===0){
+ const pad=i=>String(i).padStart(2,'0')
+ s='<div class="between ticker"><b>'+(rt?'Spark-X2.6-1.7B &nbsp; / &nbsp; Q4_K_M &nbsp; / &nbsp; CPU':'Preparing the local model')+'</b><span>'+(rt?'LocalModelGateway &nbsp; · &nbsp; 127.0.0.1 &nbsp; · &nbsp; load '+fmt(rt.load_s):'SparkACEHarness')+'</span></div><div class="track"><div class="bar" style="width:'+n/tickets.length*100+'%"></div></div>'
+ s+='<div class="grid"><div><div class="panel"><small>tickets.csv &nbsp; / &nbsp; '+q.ticket_id+'</small><h2>'+e(q.subject)+'</h2><p>'+e(q.body||'(empty)')+'</p><div class="dim">Only subject and body go into the prompt.</div></div><div class="ticker between"><b>Inspect a ticket</b><span class="dim">Mint = received</span></div><div class="tickets">'+tickets.map((x,i)=>'<button onclick="choose('+i+')" class="'+(i===pick?'sel':i<n?'complete':'')+'">'+x.ticket_id+'</button>').join('')+'</div></div>'
+ s+='<div class="panel dark"><div class="between"><small>Local response &nbsp; / &nbsp; '+q.ticket_id+'</small><span>'+fmt(r?.latency_s)+'</span></div>'
+ if(r){s+='<pre>'+e(a.valid?JSON.stringify(JSON.parse(a.raw),null,2):a.raw)+'</pre><div class="line"><em>'+(a.valid?'Valid JSON':'Manual fallback')+'</em><span>'+a.usage.prompt_tokens+' input &nbsp; / &nbsp; '+a.usage.completion_tokens+' output tokens</span></div>'}
+ else s+='<h2>Waiting for '+q.ticket_id+'</h2><p class="muted">One local request per ticket, in source order.</p>'
+ if(v)s+=line('Excel &nbsp; / &nbsp; Triage!A'+v.rows[q.ticket_id],'Gold &nbsp; '+e(q.gold_category)+' / '+e(q.gold_urgency))
+ s+='</div></div>'
+ }else if(tab===1){
+ s=hero('SparkACEHarness &nbsp; / &nbsp; StructuredSkillExecutor','Can the file leave the desk?')+'<div class="grid"><div class="panel"><small>edge-tables &nbsp; / &nbsp; Execution log</small>'
+ for(const [i,k] of ['excel','inspect','calculate · omit T04','calculate · full file'].entries()){
+ let x=log[i];s+=line('<b>0'+(i+1)+'</b> &nbsp; '+k,x?.done?'<em>Done</em>':x?'Running':'Queued')}
+ s+='<h3>support-triage.xlsx</h3><p class="dim">'+(log[0]?.result?Object.entries(log[0].result.rows).map(([k,n])=>k+' ('+n+')').join(' &nbsp; / &nbsp; '):'Source: queue.csv')+'</p><p>SQL reads the saved Triage sheet. The negative control omits one row in the query only.</p></div>'
+ s+='<div class="panel dark"><small>DuckDB &nbsp; / &nbsp; File readback</small><pre>SELECT count(*) AS rows_total,\n       count(DISTINCT Ticket) AS distinct_ids,\n       … AS invalid_rows\nFROM Triage</pre>'+line('Without T04',neg?neg[0]+' rows &nbsp; / &nbsp; REJECT':'…')+line('Full workbook',gate?gate[0]+' rows &nbsp; / &nbsp; '+gate[1]+' unique':'…')+line('Invalid rows',gate?gate[2]:'…')+line('Independent cell check',v?'<em>'+v.triage_cells+' cells &nbsp; / &nbsp; '+v.status+'</em>':'…')+'</div></div>'
+ }else if(m){
+ const h=m.needs_review,z=m.additional_review
+ s=hero('Original prompt &nbsp; → &nbsp; revised policy &nbsp; / &nbsp; same 40 synthetic tickets','What still needs a person?')+'<div class="grid"><div class="panel"><small>Gold labels &nbsp; / &nbsp; exact match</small>'
+ for(const [k,t] of Object.entries({category:'Category',urgency:'Urgency',both:'Both labels',critical_recall:'Critical recall',false_urgent_low:'False alarms scored low'}))s+=line(t,base[k]+' &nbsp; → &nbsp; <em>'+m[k]+(typeof m[k]==='number'?' / 40':'')+'</em>')
+ s+='<p class="dim">Mean '+fmt(m.mean_s)+' &nbsp; · &nbsp; Median '+fmt(m.median_s)+' &nbsp; · &nbsp; Sum '+fmt(m.total_s)+'</p></div><div class="panel dark"><small>Model flag &nbsp; / &nbsp; error detection</small><h2>'+h.caught+' of '+m.misses.length+' misses flagged</h2>'+line('Precision',h.caught+' / '+h.count)+line('Recall',h.caught+' / '+m.misses.length)+'<p>Separate review rules prioritize '+z.count+' tickets, covering '+z.caught+' misses. Every action still needs approval.</p><small>Open a miss</small><div>'+m.misses.map(x=>'<button onclick="choose('+(Number(x.id.slice(1))-1)+')">'+x.id+'</button>').join('')+'</div></div></div>'
+ }else s=hero('Evaluation','Waiting for all responses')
+ document.getElementById('content').innerHTML=s
+ document.getElementById('foot').innerHTML=rt?'SparkACEHarness &nbsp; '+rt.harness.slice(0,10)+' &nbsp; / &nbsp; HF &nbsp; '+rt.revision.slice(0,10)+' &nbsp; / &nbsp; '+e(rt.cpu)+' &nbsp; / &nbsp; 4 threads &nbsp; / &nbsp; temperature 0':'Synthetic data only &nbsp; / &nbsp; No automated replies'
+}
+</script><!--DATA--></html>

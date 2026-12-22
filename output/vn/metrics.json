@@ -1,0 +1,66 @@
+{
+  "n": 5,
+  "category": 4,
+  "category_accuracy": 0.8,
+  "urgency": 4,
+  "urgency_accuracy": 0.8,
+  "both": 3,
+  "both_accuracy": 0.6,
+  "critical_recall": "1/1",
+  "false_urgent_low": "1/1",
+  "needs_review": {
+    "count": 3,
+    "caught": 2,
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "ids": [
+      "V01",
+      "V03",
+      "V05"
+    ]
+  },
+  "retries": 0,
+  "fallback": [],
+  "load_s": 5.763675600000001,
+  "total_s": 22.028420499991626,
+  "loop_s": 22.036621999926865,
+  "mean_s": 4.405684099998325,
+  "median_s": 4.344855700037442,
+  "p95_s": 5.156995399971493,
+  "distribution": {
+    "critical": 1,
+    "low": 2,
+    "high": 1,
+    "normal": 1
+  },
+  "misses": [
+    {
+      "id": "V01",
+      "gold": [
+        "technical",
+        "critical"
+      ],
+      "pred": [
+        "billing",
+        "critical"
+      ],
+      "review": true,
+      "reference": "all checkout blocked",
+      "reason": "Ticket states all customers are experiencing 500 errors during checkout and the store is completely stopping sales, indicating business stopped and production impact"
+    },
+    {
+      "id": "V05",
+      "gold": [
+        "other",
+        "normal"
+      ],
+      "pred": [
+        "other",
+        "low"
+      ],
+      "review": true,
+      "reference": "no diagnostic context",
+      "reason": "Empty body with vague subject requires review"
+    }
+  ]
+}

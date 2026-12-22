@@ -1,0 +1,9 @@
+Startup extract. Session URLs omitted.
+$ node scripts/fetch-runtimes.mjs --allow-missing-chat-runtime && pnpm build && node packages/web/server/start.js
+uv 0.11.19 → resources\bin\win32-x64\uv.exe
+local-model runtime (sparkaceharness-runtime-win32-x64.zip) → resources\local-model\runtime\win32-x64
+$ pnpm --filter @sparkaceharness/web build
+$ vite build
+✓ 506 modules transformed.
+✓ built in 1.35s
+The SparkACEHarness web interface is running

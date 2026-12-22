@@ -1,0 +1,50 @@
+{
+  "dev": {
+    "count": 40,
+    "prediction_source": "outputs/NoRush-V3/Project/output/classifications.json",
+    "prediction_sha256": "86a87257cb167a6c719784b35b67a2e25f24a7e3ecd06603ae561f71e67f034f",
+    "gold_source": "outputs/NoRush-V3/Project/entry/data/tickets.csv",
+    "gold_sha256": "f91943a927712b927f2bbf1b2f0f1194a536cad19d13c6460b8b877a6be79bea",
+    "scorecard_bits_confirmed": 240
+  },
+  "en_heldout": {
+    "count": 40,
+    "prediction_source": "work/rerun60/en/classifications.json",
+    "prediction_sha256": "6fe76421e379f4b7c8a1c5e40a2dc3cfebb1b5fc4697c48038deed3bf689f94a",
+    "gold_source": "work/dot/V2/experiments/holdout/partitions/en-gold.csv",
+    "gold_sha256": "4134ceee6c3511d08e28d90f403f0bb955c54aacacaf99cd957c52e53c1c30d0",
+    "scorecard_bits_confirmed": 240
+  },
+  "vi_heldout": {
+    "count": 20,
+    "prediction_source": "work/rerun60/vi/classifications.json",
+    "prediction_sha256": "482a5b4e4536101461ce922c359dd2a4d3b1ab0d45cd6e0b345e29daed68e4cd",
+    "gold_source": "work/dot/V2/experiments/holdout/partitions/vi-gold.csv",
+    "gold_sha256": "a5b80883c293e5349b325eed2e8395c898965f1980438ec84b75b8e5e943d297",
+    "scorecard_bits_confirmed": 120
+  },
+  "dev_VM_base_prompt_exact_matches": 0,
+  "public_project_sha256": "a6ef5336b89bc039ad27caacefe773bee19b2e057303568349175635babbf68f",
+  "review_scope": {
+    "all": {
+      "caught": 27,
+      "errors": 56,
+      "flagged": 50
+    },
+    "dev": {
+      "caught": 9,
+      "errors": 19,
+      "flagged": 21
+    },
+    "en_heldout": {
+      "caught": 8,
+      "errors": 21,
+      "flagged": 17
+    },
+    "vi_heldout": {
+      "caught": 10,
+      "errors": 16,
+      "flagged": 12
+    }
+  }
+}

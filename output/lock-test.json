@@ -1,0 +1,14 @@
+[
+  {
+    "retry": false,
+    "status": "WinError 5",
+    "seconds": 0.0012830999912694097,
+    "rows": 31
+  },
+  {
+    "retry": true,
+    "status": "OK",
+    "seconds": 0.2556659000692889,
+    "rows": 32
+  }
+]

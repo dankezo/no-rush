@@ -1,0 +1,76 @@
+1
+00:00:00,000 --> 00:00:08,000
+The subject shouts URGENT. The sender is on holiday and says there is no rush.
+
+2
+00:00:08,000 --> 00:00:16,000
+SparkACEHarness loads the verified GGUF and serves it on this Windows laptop.
+
+3
+00:00:16,000 --> 00:00:26,600
+Watch ticket four. Spark sees the subject and body. The reference labels stay out of the prompt.
+
+4
+00:00:26,600 --> 00:00:33,440
+Spark assigns account and low. The original prompt had sent this to feature requests.
+
+5
+00:00:33,440 --> 00:00:40,290
+Spark did not ask for review. Would you issue a password reset without checking identity?
+
+6
+00:00:40,290 --> 00:00:48,320
+These are incoming responses. Click any ticket in the saved review page to inspect it.
+
+7
+00:00:48,320 --> 00:00:57,430
+T15 says only “it does not work”. Spark flags it but guesses high. Our reference holds it at normal.
+
+8
+00:00:57,430 --> 00:01:06,550
+Every response is checked for five fields, allowed labels and a real Boolean flag.
+
+9
+00:01:06,550 --> 00:01:16,770
+An empty body is a reason to ask a question. T35 gets a flag, yet its urgency is wrong.
+
+10
+00:01:16,770 --> 00:01:24,760
+The edge-tables skill sorts by urgency, creates three sheets and reopens the Excel file.
+
+11
+00:01:24,760 --> 00:01:32,300
+We deliberately omit T04 in one query. The 39-row result must fail the delivery check.
+
+12
+00:01:32,300 --> 00:01:39,610
+The full sheet passes. A separate check compares all 360 data cells and the summary totals.
+
+13
+00:01:39,610 --> 00:01:48,410
+The support lead starts with nine critical predictions, then scrolls to the low-priority requests.
+
+14
+00:01:48,410 --> 00:01:55,110
+Here is the safeguard. Low urgency stays low. A separate rule still calls for identity verification.
+
+15
+00:01:55,110 --> 00:01:59,860
+Summary counts the workload. Methodology explains the checks. No action is automatic.
+
+16
+00:01:59,860 --> 00:02:10,940
+The revised policy caught six of seven critical tickets. Overall urgency accuracy fell from 70% to 65%.
+
+17
+00:02:10,940 --> 00:02:20,560
+Every product image vanished. Spark said high. The desk calls this critical. Spark also flagged it for review.
+
+18
+00:02:20,560 --> 00:02:28,060
+The password reset can wait. The storefront deserves a call now.
+
+19
+00:02:28,060 --> 00:02:35,530
+Spark flagged only nine of nineteen errors. Use this queue to decide what to read first.
+

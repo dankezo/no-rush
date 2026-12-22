@@ -1,0 +1,342 @@
+[
+  {
+    "skill": "edge-tables",
+    "operation": "excel",
+    "parameters": {
+      "output": "support-triage.xlsx",
+      "data": [
+        "queue.csv"
+      ],
+      "spec": "## Triage\n```sql\nSELECT ticket AS Ticket, urgency AS Urgency, checkpoint AS Checkpoint, subject AS Subject, category AS Category, flag AS Flag, action AS \"Proposed action\", body AS \"Original message\", reason AS \"Spark reason\" FROM queue ORDER BY CASE urgency WHEN 'critical' THEN 1 WHEN 'high' THEN 2 WHEN 'normal' THEN 3 ELSE 4 END, ticket\n```\n## Summary\n```sql\nSELECT urgency AS Urgency, count(*) AS Tickets, count(*) FILTER (WHERE flag='Yes') AS Flagged, count(*) FILTER (WHERE checkpoint <> 'Standard') AS Priority, count(*) FILTER (WHERE checkpoint='Standard') AS Standard FROM queue GROUP BY urgency ORDER BY CASE urgency WHEN 'critical' THEN 1 WHEN 'high' THEN 2 WHEN 'normal' THEN 3 ELSE 4 END\n```\n## Methodology\n| Field | How to use this queue |\n|---|---|\n| Start here | Read critical first. Check the original message before acting. All suggestions are drafts. |\n| Checkpoint | A separate English rule marks the first check to make. Standard tickets still need a person. |\n| Flag | Spark requested review, or the response failed validation twice. No means no flag, never approval. |\n| Priority | All checkpoints except Standard. This includes critical, sensitive and ambiguous cases. |\n| Safety | Verify identity and impact. A human approves every refund, access change, deletion and reply. |\n| Source | Synthetic tickets.csv. Only the subject and body enter the prompt. Gold is used for scoring. |\n| Inference | Spark-X2.6-1.7B Q4_K_M on CPU via SparkACEHarness. Temperature 0. Details in runtime.json. |\n| Snapshot | edge-tables SQL at export time. Rerun for new results. No live connection or automatic actions. |\n| Audit | See delivery-check.json for the SQL readback and metrics.json for label errors. |",
+      "replace": true
+    },
+    "utc": "2026-12-22T01:16:31.471Z",
+    "access": [
+      {
+        "tool": "read",
+        "local": "queue.csv"
+      },
+      {
+        "tool": "write",
+        "local": "support-triage.xlsx"
+      }
+    ],
+    "result": {
+      "artifacts": [
+        ".\\support-triage.xlsx"
+      ],
+      "sheets": [
+        "Triage",
+        "Summary",
+        "Methodology"
+      ],
+      "rows": {
+        "Triage": 40,
+        "Summary": 4,
+        "Methodology": 9
+      },
+      "formulas": 0,
+      "validation": "Structure and formula checks passed. Verify the methodology against the sources."
+    },
+    "done": "2026-12-22T01:16:33.986Z"
+  },
+  {
+    "skill": "edge-tables",
+    "operation": "inspect",
+    "parameters": {
+      "file": "support-triage.xlsx"
+    },
+    "utc": "2026-12-22T01:16:34.527Z",
+    "access": [
+      {
+        "tool": "read",
+        "local": "support-triage.xlsx"
+      }
+    ],
+    "result": {
+      "file": "support-triage.xlsx",
+      "sheet_count": 3,
+      "sheets": [
+        {
+          "sheet": "Triage",
+          "columns": [
+            "Ticket",
+            "Urgency",
+            "Checkpoint",
+            "Subject",
+            "Category",
+            "Flag",
+            "Proposed action",
+            "Original message",
+            "Spark reason"
+          ],
+          "total": 40,
+          "rows": [
+            [
+              "T01",
+              "critical",
+              "Check impact",
+              "Production API returning 500 for all customers",
+              "technical",
+              "Yes",
+              "Investigate the production API 500 errors and resolve checko",
+              "Since 09:12 every API call returns 500. Our checkout is down",
+              "Production API returning 500 for all customers with checkout"
+            ],
+            [
+              "T05",
+              "critical",
+              "Verify identity",
+              "App crashes on login after update",
+              "technical",
+              "Yes",
+              "Investigate the crash on login after update and resolve the ",
+              "Version 4.2 crashes immediately after login on Android 14. R",
+              "Version 4.2 crashes immediately after login on Android 14 wi"
+            ],
+            [
+              "T07",
+              "critical",
+              "Verify identity",
+              "Cannot access admin panel, team locked out",
+              "account",
+              "Yes",
+              "Investigate and resolve account access lockout for the admin",
+              "Our only admin left the company and nobody can access billin",
+              "Ticket describes production-level access failure (admin lock"
+            ]
+          ]
+        },
+        {
+          "sheet": "Summary",
+          "columns": [
+            "Urgency",
+            "Tickets",
+            "Flagged",
+            "Priority",
+            "Standard"
+          ],
+          "total": 4,
+          "rows": [
+            [
+              "critical",
+              9,
+              8,
+              9,
+              0
+            ],
+            [
+              "high",
+              13,
+              12,
+              12,
+              1
+            ],
+            [
+              "normal",
+              5,
+              0,
+              4,
+              1
+            ],
+            [
+              "low",
+              13,
+              1,
+              7,
+              6
+            ]
+          ]
+        },
+        {
+          "sheet": "Methodology",
+          "columns": [
+            "Field",
+            "How to use this queue"
+          ],
+          "total": 9,
+          "rows": [
+            [
+              "Start here",
+              "Read critical first. Check the original message before actin"
+            ],
+            [
+              "Checkpoint",
+              "A separate English rule marks the first check to make. Stand"
+            ],
+            [
+              "Flag",
+              "Spark requested review, or the response failed validation tw"
+            ],
+            [
+              "Priority",
+              "All checkpoints except Standard. This includes critical, sen"
+            ],
+            [
+              "Safety",
+              "Verify identity and impact. A human approves every refund, a"
+            ],
+            [
+              "Source",
+              "Synthetic tickets.csv. Only the subject and body enter the p"
+            ],
+            [
+              "Inference",
+              "Spark-X2.6-1.7B Q4_K_M on CPU via SparkACEHarness. Temperatu"
+            ],
+            [
+              "Snapshot",
+              "edge-tables SQL at export time. Rerun for new results. No li"
+            ],
+            [
+              "Audit",
+              "See delivery-check.json for the SQL readback and metrics.jso"
+            ]
+          ]
+        }
+      ],
+      "next": "Use worksheet names as SQL table names. To see more rows, call inspect with sheet and offset."
+    },
+    "done": "2026-12-22T01:16:35.908Z"
+  },
+  {
+    "skill": "edge-tables",
+    "operation": "calculate",
+    "parameters": {
+      "data": [
+        "support-triage.xlsx"
+      ],
+      "query": "SELECT count(*) AS rows_total, count(DISTINCT Ticket) AS distinct_ids,\n count(*) FILTER (WHERE coalesce(trim(Ticket),'')='' OR coalesce(trim(Subject),'')='' OR coalesce(trim(\"Proposed action\"),'')='' OR coalesce(trim(\"Original message\"),'')='' OR coalesce(trim(\"Spark reason\"),'')='' OR coalesce(trim(Checkpoint),'')='' OR coalesce(Flag,'') NOT IN ('Yes','No') OR coalesce(Category,'') NOT IN ('account','billing','technical','feature_request','other') OR coalesce(Urgency,'') NOT IN ('low','normal','high','critical')) AS invalid_rows,\n count(*) FILTER (WHERE Flag='Yes') AS flagged, count(*) FILTER (WHERE Urgency='critical') AS critical, count(*) FILTER (WHERE Urgency='high') AS high, count(*) FILTER (WHERE Urgency='normal') AS normal, count(*) FILTER (WHERE Urgency='low') AS low FROM Triage WHERE Ticket <> 'T04'",
+      "output": "negative-control.json",
+      "basis": "Intentional omission in query only. Must fail."
+    },
+    "utc": "2026-12-22T01:16:35.909Z",
+    "access": [
+      {
+        "tool": "read",
+        "local": "support-triage.xlsx"
+      },
+      {
+        "tool": "write",
+        "local": "negative-control.json"
+      }
+    ],
+    "result": {
+      "artifacts": [
+        ".\\negative-control.json"
+      ],
+      "row_count": 1,
+      "columns": [
+        "rows_total",
+        "distinct_ids",
+        "invalid_rows",
+        "flagged",
+        "critical",
+        "high",
+        "normal",
+        "low"
+      ],
+      "basis": "Intentional omission in query only. Must fail.",
+      "notes": [
+        "Reuse these rows in Excel by putting SELECT * FROM negative-control in an excel SQL block."
+      ],
+      "preview": {
+        "columns": [
+          "rows_total",
+          "distinct_ids",
+          "invalid_rows",
+          "flagged",
+          "critical",
+          "high",
+          "normal",
+          "low"
+        ],
+        "rows": [
+          [
+            39,
+            39,
+            0,
+            21,
+            9,
+            13,
+            5,
+            12
+          ]
+        ],
+        "total": 1,
+        "next_offset": null
+      }
+    },
+    "done": "2026-12-22T01:16:38.619Z"
+  },
+  {
+    "skill": "edge-tables",
+    "operation": "calculate",
+    "parameters": {
+      "data": [
+        "support-triage.xlsx"
+      ],
+      "query": "SELECT count(*) AS rows_total, count(DISTINCT Ticket) AS distinct_ids,\n count(*) FILTER (WHERE coalesce(trim(Ticket),'')='' OR coalesce(trim(Subject),'')='' OR coalesce(trim(\"Proposed action\"),'')='' OR coalesce(trim(\"Original message\"),'')='' OR coalesce(trim(\"Spark reason\"),'')='' OR coalesce(trim(Checkpoint),'')='' OR coalesce(Flag,'') NOT IN ('Yes','No') OR coalesce(Category,'') NOT IN ('account','billing','technical','feature_request','other') OR coalesce(Urgency,'') NOT IN ('low','normal','high','critical')) AS invalid_rows,\n count(*) FILTER (WHERE Flag='Yes') AS flagged, count(*) FILTER (WHERE Urgency='critical') AS critical, count(*) FILTER (WHERE Urgency='high') AS high, count(*) FILTER (WHERE Urgency='normal') AS normal, count(*) FILTER (WHERE Urgency='low') AS low FROM Triage",
+      "output": "delivery-check.json",
+      "basis": "Reopen the delivered XLSX. Require 40 unique tickets and complete labels, actions and evidence."
+    },
+    "utc": "2026-12-22T01:16:38.620Z",
+    "access": [
+      {
+        "tool": "read",
+        "local": "support-triage.xlsx"
+      },
+      {
+        "tool": "write",
+        "local": "delivery-check.json"
+      }
+    ],
+    "result": {
+      "artifacts": [
+        ".\\delivery-check.json"
+      ],
+      "row_count": 1,
+      "columns": [
+        "rows_total",
+        "distinct_ids",
+        "invalid_rows",
+        "flagged",
+        "critical",
+        "high",
+        "normal",
+        "low"
+      ],
+      "basis": "Reopen the delivered XLSX. Require 40 unique tickets and complete labels, actions and evidence.",
+      "notes": [
+        "Reuse these rows in Excel by putting SELECT * FROM delivery-check in an excel SQL block."
+      ],
+      "preview": {
+        "columns": [
+          "rows_total",
+          "distinct_ids",
+          "invalid_rows",
+          "flagged",
+          "critical",
+          "high",
+          "normal",
+          "low"
+        ],
+        "rows": [
+          [
+            40,
+            40,
+            0,
+            21,
+            9,
+            13,
+            5,
+            13
+          ]
+        ],
+        "total": 1,
+        "next_offset": null
+      }
+    },
+    "done": "2026-12-22T01:16:41.173Z"
+  }
+]

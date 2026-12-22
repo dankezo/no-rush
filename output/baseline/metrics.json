@@ -1,0 +1,381 @@
+{
+  "n": 40,
+  "category": 28,
+  "category_accuracy": 0.7,
+  "urgency": 28,
+  "urgency_accuracy": 0.7,
+  "both": 18,
+  "both_accuracy": 0.44999999999999996,
+  "critical_recall": "4/7",
+  "false_urgent_low": "3/3",
+  "needs_review": {
+    "count": 1,
+    "caught": 1,
+    "precision": 1.0,
+    "recall": 0.045454545454545456,
+    "ids": [
+      "T35"
+    ]
+  },
+  "retries": 0,
+  "fallback": [],
+  "load_s": 5.7416625,
+  "total_s": 123.38588150031865,
+  "loop_s": 123.54224339989014,
+  "mean_s": 3.084647037507966,
+  "median_s": 3.0791878500021994,
+  "p95_s": 3.45129979995545,
+  "distribution": {
+    "critical": 6,
+    "high": 16,
+    "low": 12,
+    "normal": 6
+  },
+  "misses": [
+    {
+      "id": "T03",
+      "gold": [
+        "account",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "how-to",
+      "reason": "User requests a feature for data export, not a blocking issue or urgent need"
+    },
+    {
+      "id": "T04",
+      "gold": [
+        "account",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "false urgent",
+      "reason": "User requests a password reset link with no rush and is on holiday until Monday."
+    },
+    {
+      "id": "T07",
+      "gold": [
+        "account",
+        "high"
+      ],
+      "pred": [
+        "account",
+        "critical"
+      ],
+      "review": false,
+      "reference": "lockout",
+      "reason": "Service access is blocked due to missing admin account"
+    },
+    {
+      "id": "T08",
+      "gold": [
+        "billing",
+        "normal"
+      ],
+      "pred": [
+        "account",
+        "normal"
+      ],
+      "review": false,
+      "reference": "invoice fix",
+      "reason": "Outdated company address on invoice requires correction"
+    },
+    {
+      "id": "T10",
+      "gold": [
+        "billing",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "pricing question",
+      "reason": "User is asking a question about pricing tiers, which is a feature wish with no urgency cues"
+    },
+    {
+      "id": "T11",
+      "gold": [
+        "account",
+        "critical"
+      ],
+      "pred": [
+        "account",
+        "high"
+      ],
+      "review": false,
+      "reference": "security access",
+      "reason": "Former employee still has access to the SaaS, requiring immediate revocation."
+    },
+    {
+      "id": "T12",
+      "gold": [
+        "technical",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "cosmetic",
+      "reason": "User reports a typo in the settings page wording"
+    },
+    {
+      "id": "T13",
+      "gold": [
+        "billing",
+        "critical"
+      ],
+      "pred": [
+        "billing",
+        "high"
+      ],
+      "review": false,
+      "reference": "revenue blocked",
+      "reason": "Payment failed repeatedly with valid card and lost orders, indicating billing or account issue"
+    },
+    {
+      "id": "T15",
+      "gold": [
+        "technical",
+        "normal"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": false,
+      "reference": "missing context",
+      "reason": "The ticket states the feature does not work, indicating a technical issue."
+    },
+    {
+      "id": "T16",
+      "gold": [
+        "other",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "false urgent",
+      "reason": "Trivial meeting room booking request with no urgency cues"
+    },
+    {
+      "id": "T17",
+      "gold": [
+        "account",
+        "high"
+      ],
+      "pred": [
+        "technical",
+        "critical"
+      ],
+      "review": false,
+      "reference": "login blocked",
+      "reason": "SMS codes and email login are blocked, causing inability to log in."
+    },
+    {
+      "id": "T19",
+      "gold": [
+        "technical",
+        "normal"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": false,
+      "reference": "performance",
+      "reason": "Dashboard takes 40 seconds to load, causing usability issues despite being usable."
+    },
+    {
+      "id": "T21",
+      "gold": [
+        "technical",
+        "critical"
+      ],
+      "pred": [
+        "technical",
+        "high"
+      ],
+      "review": false,
+      "reference": "visible breakage",
+      "reason": "Product images are broken due to a recent deploy and store appears empty."
+    },
+    {
+      "id": "T25",
+      "gold": [
+        "technical",
+        "normal"
+      ],
+      "pred": [
+        "billing",
+        "high"
+      ],
+      "review": false,
+      "reference": "single order",
+      "reason": "Order processing stuck for 3 days affects customer satisfaction but workaround may exist"
+    },
+    {
+      "id": "T26",
+      "gold": [
+        "technical",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "false critical",
+      "reason": "User requests font change, which is a cosmetic issue with no urgency conflict"
+    },
+    {
+      "id": "T30",
+      "gold": [
+        "account",
+        "low"
+      ],
+      "pred": [
+        "account",
+        "normal"
+      ],
+      "review": false,
+      "reference": "plan question",
+      "reason": "User asking about seat count in current plan"
+    },
+    {
+      "id": "T32",
+      "gold": [
+        "billing",
+        "normal"
+      ],
+      "pred": [
+        "billing",
+        "high"
+      ],
+      "review": false,
+      "reference": "pricing",
+      "reason": "User reports price increase is too high and requests loyalty discount, indicating money issue but workaround may exist."
+    },
+    {
+      "id": "T33",
+      "gold": [
+        "feature_request",
+        "normal"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "feature",
+      "reason": "User requests a feature to speed up stock checks"
+    },
+    {
+      "id": "T35",
+      "gold": [
+        "other",
+        "normal"
+      ],
+      "pred": [
+        "other",
+        "low"
+      ],
+      "review": true,
+      "reference": "empty ticket",
+      "reason": "Missing fields and no urgency cues indicate trivial issue"
+    },
+    {
+      "id": "T37",
+      "gold": [
+        "technical",
+        "high"
+      ],
+      "pred": [
+        "billing",
+        "high"
+      ],
+      "review": false,
+      "reference": "data correctness",
+      "reason": "Revenue report incorrectly counts refunded orders twice, causing numbers to mismatch bank"
+    },
+    {
+      "id": "T38",
+      "gold": [
+        "other",
+        "low"
+      ],
+      "pred": [
+        "feature_request",
+        "low"
+      ],
+      "review": false,
+      "reference": "training",
+      "reason": "Request to book a training session for new staff is a feature wish with no urgency cues."
+    },
+    {
+      "id": "T39",
+      "gold": [
+        "billing",
+        "critical"
+      ],
+      "pred": [
+        "technical",
+        "critical"
+      ],
+      "review": false,
+      "reference": "partial outage revenue",
+      "reason": "Payment gateway down is blocking customers' payments and affecting 30% of orders."
+    }
+  ],
+  "additional_review": {
+    "count": 29,
+    "caught": 16,
+    "precision": 0.5517241379310345,
+    "recall": 0.7272727272727273,
+    "ids": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T07",
+      "T08",
+      "T11",
+      "T13",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T31",
+      "T32",
+      "T34",
+      "T35",
+      "T36",
+      "T37",
+      "T39",
+      "T40"
+    ]
+  }
+}
